@@ -20,4 +20,8 @@ figure.shot{margin:1.4rem 0}
 footer{margin-top:3rem;padding-top:.8rem;border-top:1px solid #d6dcd9;font-size:.9rem;color:#55625f}
 dt{font-weight:600;margin-top:1rem}
 dd{margin:.2rem 0 0}
-@media (prefers-color-scheme:dark){body{background:#0f1514;color:#e3ebe7}a{color:#6db8a4}nav,hr,footer{border-color:#2a3735}.small,footer{color:#97a9a4}.shot img{border-color:#2a3735}.btn{background:#3f8a77;color:#fff}.note{background:#262212;border-color:#a8871d}}
+.signup{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:1rem 0}
+.signup label{flex-basis:100%;font-weight:600}
+.signup input[type=email]{flex:1 1 12rem;min-width:0;font:inherit;padding:.5rem .7rem;border:1px solid #b9c3bf;border-radius:.5rem;background:#fff;color:inherit}
+.signup button{font:inherit;font-weight:600;padding:.55rem 1rem;border:0;border-radius:.5rem;background:#2c6a5c;color:#fff;cursor:pointer}
+@media (prefers-color-scheme:dark){body{background:#0f1514;color:#e3ebe7}a{color:#6db8a4}nav,hr,footer{border-color:#2a3735}.small,footer{color:#97a9a4}.shot img{border-color:#2a3735}.btn{background:#3f8a77;color:#fff}.note{background:#262212;border-color:#a8871d}.signup input[type=email]{background:#1a2321;border-color:#3a4a47}.signup button{background:#3f8a77}}
