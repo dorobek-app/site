@@ -20,6 +20,12 @@ figure.shot{margin:1.4rem 0}
 .shot.phone img{max-width:min(100%,300px);margin:0 auto;border-radius:1.2rem}
 .btn{display:inline-block;margin:.3rem .4rem .3rem 0;padding:.55rem 1rem;border-radius:.5rem;background:#2c6a5c;color:#fff;text-decoration:none;font-weight:600}
 .note{padding:.7rem 1rem;border-left:4px solid #c9a227;background:#fbf6e6}
+/* The home page's features: cards, two across on a computer and one on a phone (the small ones three across). */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:.8rem;margin:1rem 0}
+.cards.small{grid-template-columns:repeat(auto-fit,minmax(12rem,1fr))}
+.card{padding:.9rem 1rem;border:1px solid #d6dcd9;border-top:3px solid #2c6a5c;border-radius:.6rem;background:#fff}
+.card h3{margin:0 0 .3rem;font-size:1rem;line-height:1.3}
+.card p{margin:0;font-size:.95rem}
 footer{margin-top:3rem;padding-top:.8rem;border-top:1px solid #d6dcd9;font-size:.9rem;color:#55625f}
 dt{font-weight:600;margin-top:1rem}
 dd{margin:.2rem 0 0}
@@ -27,7 +33,7 @@ dd{margin:.2rem 0 0}
 .signup label{flex-basis:100%;font-weight:600}
 .signup input[type=email]{flex:1 1 12rem;min-width:0;font:inherit;padding:.5rem .7rem;border:1px solid #b9c3bf;border-radius:.5rem;background:#fff;color:inherit}
 .signup button{font:inherit;font-weight:600;padding:.55rem 1rem;border:0;border-radius:.5rem;background:#2c6a5c;color:#fff;cursor:pointer}
-@media (prefers-color-scheme:dark){body{background:#0f1514;color:#e3ebe7}a{color:#6db8a4}nav,hr,footer{border-color:#2a3735}.small,footer{color:#97a9a4}.shot img{border-color:#2a3735}.btn{background:#3f8a77;color:#fff}.note{background:#262212;border-color:#a8871d}.signup input[type=email]{background:#1a2321;border-color:#3a4a47}.signup button{background:#3f8a77}}
+@media (prefers-color-scheme:dark){body{background:#0f1514;color:#e3ebe7}.card{background:#161f1d;border-color:#2a3735;border-top-color:#3f8a77}a{color:#6db8a4}nav,hr,footer{border-color:#2a3735}.small,footer{color:#97a9a4}.shot img{border-color:#2a3735}.btn{background:#3f8a77;color:#fff}.note{background:#262212;border-color:#a8871d}.signup input[type=email]{background:#1a2321;border-color:#3a4a47}.signup button{background:#3f8a77}}
 /* The articles (zmiany-2027/): the date they were checked, figures still awaiting a final act, tables that fit a phone,
    the update log and sources, and the calculator. */
 .meta{font-size:.9rem;color:#55625f;margin:-.4rem 0 1rem}
