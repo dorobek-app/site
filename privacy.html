@@ -1,8 +1,16 @@
 <!doctype html>
 <html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Prywatność — Dorobek</title><link rel="stylesheet" href="style.css"></head><body id="top">
+<title>Prywatność — Dorobek</title>
+<meta name="description" content="Co aplikacja Dorobek i ta strona wysyłają, dokąd, i co zostaje na Twoim komputerze.">
+<link rel="canonical" href="https://dorobek.app/privacy.html">
+<link rel="alternate" hreflang="pl" href="https://dorobek.app/privacy.html">
+<link rel="alternate" hreflang="en" href="https://dorobek.app/en/privacy.html">
+<meta property="og:site_name" content="Dorobek"><meta property="og:type" content="website"><meta property="og:image" content="https://dorobek.app/img/share.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css"></head><body id="top">
 <div id="pl">
-<nav><a href="index.html#pl">Start</a> · <a href="download.html#pl">Pobierz</a> · <a href="relay.html#pl">Przekaźnik</a> · <a href="help.html#pl">Pomoc</a> · <a href="zmiany-2027/">Zmiany 2027</a> · <a href="privacy.html#pl">Prywatność</a> · <a href="#en">English</a></nav>
+<a class="brand" href="index.html#pl"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="3.5" width="18" height="5" rx="2" fill="#c9a23a"/><rect x="3" y="9.5" width="18" height="5" rx="2" fill="#2c6a5c"/><rect x="3" y="15.5" width="18" height="5" rx="2" fill="#7fb3a4"/></svg>Dorobek</a>
+<nav><a href="index.html#pl">Start</a> · <a href="download.html#pl">Pobierz</a> · <a href="relay.html#pl">Przekaźnik</a> · <a href="help.html#pl">Pomoc</a> · <a href="zmiany-2027/">Zmiany 2027</a> · <a href="privacy.html#pl">Prywatność</a> · <a href="en/privacy.html" lang="en" hreflang="en">English</a></nav>
 <h1>Prywatność: co aplikacja wysyła i dokąd</h1>
 <p>Twoje dane zostają na Twoim komputerze. Aplikacja nie ma konta, analityki ani reklam i nigdy nie wysyła Twoich kwot,
 nazw ani notatek, chyba że włączysz jedną z opcjonalnych usług poniżej i z niej skorzystasz.</p>
@@ -76,78 +84,5 @@ Możesz też złożyć skargę do Prezesa UODO (ul. Stawki 2, 00-193 Warszawa, u
 <footer>Aplikację Dorobek tworzy Mateusz Lukowiec Consulting, ul. Objazdowa 41, 43-100 Tychy. NIP: 6462863603.
 Kontakt: <a href="mailto:kontakt@dorobek.app">kontakt@dorobek.app</a>. Ta strona nie używa ciasteczek i nie wczytuje niczego z innych stron. <a href="privacy.html#pl">Prywatność</a>.</footer>
 </div>
-
-<hr id="en">
-<div lang="en">
-<nav><a href="index.html#en">Home</a> · <a href="download.html#en">Download</a> · <a href="relay.html#en">Phone relay</a> · <a href="help.html#en">Help</a> · <a href="privacy.html#en">Privacy</a> · <a href="#top">Polski</a></nav>
-
-<h1>Privacy: what the app sends where</h1>
-<p>Your figures stay on your computer. The app has no account, no analytics and no advertising, and it never sends
-your amounts, names or notes anywhere unless you switch on one of the optional services below and use it.</p>
-
-<h2>What it fetches by itself</h2>
-<ul>
-<li><b>New versions.</b> Once a day it reads a small file describing the latest version from GitHub
-  (<code>github.com/dorobek-app/releases</code>), and on Windows downloads the new version from there. The request
-  carries nothing about you, not even which version you have. GitHub sees your computer's internet address, as with any
-  download. Turn it off in Settings → New versions → Don't check.</li>
-<li><b>Prices.</b> For each share, ETF or fund you hold, the app asks for its price by its symbol (for example
-  <code>VOO</code>), never with how many you have: from Yahoo Finance, Bankier.pl and GPW (the Warsaw Stock Exchange),
-  CoinGecko for crypto, and Alpha Vantage only if you gave it your own key.</li>
-<li><b>The licence check</b>, once licences go on sale (the beta doesn't do it yet). At the first start and once a
-day, the app tells the licence server (<code>licence.dorobek.app</code>) a random id made on your computer and a
-one-way hash of the computer's own id, so the trial can't be restarted by reinstalling, and gets back how long your
-trial or licence runs. It's the only request that carries an id; nothing about your figures goes with it. If you give
-this computer a name in Settings → Licence, or an email address for a reminder before the trial ends (both
-optional), those go too.</li>
-<li><b>Exchange rates</b> from the National Bank of Poland (NBP) and Frankfurter (the European Central Bank's rates).</li>
-<li><b>Public statistics</b> for the plan and some calculators: inflation from Eurostat and house prices from the NBP.
-  Nothing of yours is sent with these.</li>
-</ul>
-<p class="small">Each of these sees your computer's internet address, as any website you visit does.</p>
-
-<h2>Only if you switch them on</h2>
-<ul>
-<li><b>Bank linking</b> (off until you set it up in Settings): your bank sends your balances and transactions,
-  read-only, through Enable Banking to your computer, with the consent you give your bank.</li>
-<li><b>Business → KSeF</b>: invoices you choose to send go to the Ministry of Finance's e-invoicing system (KSeF).</li>
-<li><b>AI help</b>, with your own Anthropic API key: the question and the figures, receipt or statement you ask about
-  go to Anthropic to be read, and the answer comes back to your computer. Nothing is sent until you ask.</li>
-<li><b>Notifications on your phone</b>: the reminder text goes through your phone browser's push service (Google,
-  Apple or Mozilla) to your phone.</li>
-<li><b>Away from home</b>: Tailscale is your own network; the <a href="relay.html#en">phone relay</a> passes an encrypted
-  connection it can't read, and the app checks the public certificate log (<code>crt.sh</code>) for your relay
-  address. The relay's own privacy page says what it sees and keeps.</li>
-</ul>
-
-<h2 id="reports">When you report a problem</h2>
-<p>A report sent from the app (<i>Report a problem</i> in Settings or Help) holds what you wrote, an email address if
-you gave one for a reply, and, unless you leave them out, diagnostics with no amounts, names or account numbers, which
-the app shows in full before sending. It passes through the licence server, which emails it to us (Scaleway, EU) and
-deletes it as soon as it's sent; it carries no id of your computer. We keep it as long as we need to answer and fix
-the problem, 24 months at most. If the app can't send it, it offers an email from your own mail program.</p>
-
-<h2>This website</h2>
-<p>It sets no cookies, has no trackers and loads no fonts, scripts or images from other sites. It's hosted on GitHub
-Pages, which logs visitors' internet addresses for security, as
-<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy
-statement</a> describes.</p>
-
-<h2 id="news">News by email</h2>
-<p>If you sign up for news on the <a href="download.html#news">download page</a>, the address and the language you
-chose go to Dorobek's licence server (<code>licence.dorobek.app</code>, on a Hetzner server in Finland, in the EU), and
-Scaleway (France, EU) sends the emails for us, with no open or click tracking. The basis is your consent (GDPR art.
-6(1)(a), art. 398 of the Polish electronic communications law), which you can withdraw at any time. Nothing is sent
-but the confirmation until you confirm the address; an unconfirmed address is deleted after 7 days, a confirmed one
-when you stop the news. Every email has links to stop news or to have the address deleted at once.</p>
-
-<h2>Who is responsible, and your rights</h2>
-<p>The controller is Mateusz Lukowiec Consulting, ul. Objazdowa 41, 43-100 Tychy, Poland. NIP: 6462863603 (VAT UE:
-PL6462863603). You can ask for access to your data, to correct, delete, restrict or move it, withdraw a consent and
-object: write to <a href="mailto:kontakt@dorobek.app">kontakt@dorobek.app</a>. You can also complain to the Polish data
-protection authority (Prezes UODO, ul. Stawki 2, 00-193 Warszawa, uodo.gov.pl).</p>
-
-<footer>Dorobek is made by Mateusz Lukowiec Consulting, ul. Objazdowa 41, 43-100 Tychy, Poland. NIP: 6462863603.
-Contact: <a href="mailto:kontakt@dorobek.app">kontakt@dorobek.app</a>. This site sets no cookies and loads nothing from other sites. <a href="privacy.html#en">Privacy</a>.</footer>
-</div>
+<p id="en" class="small" lang="en"><a href="en/privacy.html" hreflang="en">This page in English</a></p>
 </body></html>

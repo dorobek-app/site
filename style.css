@@ -5,6 +5,9 @@ body{font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;max-width:44rem
 h1{font-size:1.7rem;line-height:1.25;margin:1.6rem 0 .8rem}
 h2{font-size:1.15rem;margin:1.6rem 0 .4rem}
 h3{font-size:1rem;margin:1.2rem 0 .2rem}
+.brand{display:inline-flex;align-items:center;gap:.45rem;margin-bottom:.5rem;font-size:1.2rem;font-weight:700;color:inherit;text-decoration:none}
+.onphone{display:none}
+@media (max-width:700px){.onphone{display:block}}
 nav{font-size:.95rem;padding-bottom:.6rem;border-bottom:1px solid #d6dcd9}
 a{color:#2c6a5c}
 code{font-size:.9em;overflow-wrap:anywhere}
@@ -30,9 +33,10 @@ dd{margin:.2rem 0 0}
 .meta{font-size:.9rem;color:#55625f;margin:-.4rem 0 1rem}
 .draft{display:inline-block;padding:0 .35rem;border-radius:.3rem;background:#fbf6e6;border:1px solid #c9a227;font-size:.8rem;font-weight:600}
 table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.95rem}
-th,td{padding:.35rem .4rem;border-bottom:1px solid #d6dcd9;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+th,td{padding:.35rem .4rem;border-bottom:1px solid #d6dcd9;text-align:left;vertical-align:top}
 td.n,th.n{text-align:right;overflow-wrap:normal}
 .log,.sources{font-size:.92rem}
+.more{margin:1.6rem 0;padding-top:.8rem;border-top:1px solid #d6dcd9}
 .cta{margin:2rem 0;padding:1rem;border-radius:.6rem;background:#e7f0ec}
 form.calc{margin:1rem 0;padding:1rem;border:1px solid #d6dcd9;border-radius:.6rem}
 form.calc label{display:block;margin:.6rem 0 .2rem;font-weight:600}
@@ -42,4 +46,4 @@ form.calc .check{font-weight:400}
 form.calc button{margin-top:.8rem;padding:.5rem 1rem;border:0;border-radius:.5rem;background:#2c6a5c;color:#fff;font-weight:600;cursor:pointer}
 output.result{display:block;margin-top:1rem}
 .total{font-size:1.25rem;font-weight:700}
-@media (prefers-color-scheme:dark){.meta{color:#97a9a4}.draft{background:#262212;border-color:#a8871d}th,td,form.calc{border-color:#2a3735}.cta{background:#18241f}form.calc input[inputmode],form.calc select{background:#17201e;color:#e3ebe7;border-color:#3d4d49}form.calc button{background:#3f8a77}}
+@media (prefers-color-scheme:dark){.meta{color:#97a9a4}.more{border-color:#2a3735}.draft{background:#262212;border-color:#a8871d}th,td,form.calc{border-color:#2a3735}.cta{background:#18241f}form.calc input[inputmode],form.calc select{background:#17201e;color:#e3ebe7;border-color:#3d4d49}form.calc button{background:#3f8a77}}
