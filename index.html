@@ -9,6 +9,7 @@
 <link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Dorobek","applicationCategory":"FinanceApplication","operatingSystem":"Windows 10, Windows 11","inLanguage":"pl","description":"Aplikacja do śledzenia majątku netto i finansów osobistych dla polskich gospodarstw domowych. Dane zostają na komputerze użytkownika.","url":"https://dorobek.app/","offers":{"@type":"Offer","price":"149","priceCurrency":"PLN","description":"90 dni za darmo, potem 149 zł rocznie"},"publisher":{"@type":"Organization","name":"Dorobek","url":"https://dorobek.app/"}}</script>
+<script src="js/zoom.js" defer></script>
 </head><body id="top">
 <div id="pl">
 <a class="brand" href="index.html#pl"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="3.5" width="18" height="5" rx="2" fill="#c9a23a"/><rect x="3" y="9.5" width="18" height="5" rx="2" fill="#2c6a5c"/><rect x="3" y="15.5" width="18" height="5" rx="2" fill="#7fb3a4"/></svg>Dorobek</a>
@@ -29,13 +30,13 @@ e-mailem</a> i pobierz go tam.</p>
 <h2>Jedna aktualizacja w miesiącu, około minuty</h2>
 <p>Każde saldo zaczyna się od zeszłego miesiąca, więc zmieniasz tylko to, co się zmieniło w ostatnim miesiącu, i zapisujesz. Kwoty wpisujesz
 tak, jak je piszesz (<code>18 400,50</code>). Jeśli liczba wygląda na pomyłkę, aplikacja zapyta przed zapisem.</p>
-<figure class="shot"><img src="img/update-pl.png" alt="Aktualizacja: salda w tym miesiącu, każde obok zeszłomiesięcznego" width="1100" height="720" loading="lazy"></figure>
+<figure class="shot"><img src="img/update-pl.png" alt="Aktualizacja: salda w tym miesiącu, każde obok zeszłomiesięcznego" width="740" height="600" loading="lazy"></figure>
 
 <h2>Wrzuć wyciągi, a aplikacja przeczyta je sama</h2>
-<p>Nie musisz niczego przepisywać. Upuść naraz wyciągi z kont i kart za miesiąc (PDF lub CSV), a Dorobek odczyta saldo,
+<p>Nie musisz niczego przepisywać. Upuść naraz wyciągi za miesiąc: z kont (PDF lub CSV) i z kart kredytowych (PDF), a Dorobek odczyta saldo,
 wydatki i przychody, podzieli je na kategorie i pokaże jako propozycje, które zatwierdzasz przed zapisem. Pliki są
 czytane na Twoim komputerze i nigdzie nie są wysyłane.</p>
-<figure class="shot"><img src="img/art-wyciagi.png" alt="Uzupełnij: dwa wczytane wyciągi z saldem, wydatkami według kategorii i przychodami do zatwierdzenia" width="760" height="443" loading="lazy"></figure>
+<figure class="shot"><img src="img/art-wyciagi.png" alt="Uzupełnij: dwa wczytane wyciągi z saldem, wydatkami według kategorii i przychodami do zatwierdzenia" width="700" height="467" loading="lazy"></figure>
 <p><b>Wolisz bez plików?</b> Możesz połączyć bank: salda i transakcje przychodzą wtedy same, tylko do odczytu, przez
 Enable Banking. Dziś wymaga to własnej aplikacji w Enable Banking, którą ustawiasz raz w Ustawieniach. W przyszłości
 połączysz bank prosto z Dorobku, bez tego kroku.</p>
@@ -49,21 +50,21 @@ bez utraty czegokolwiek.</p>
 <p>Akcje, ETF-y i kryptowaluty są wyceniane za Ciebie, a inne waluty przeliczane po bieżącym kursie. Każda pozycja ma
 swój zwrot i dywidendy, także na IKE i IKZE. Historię wczytasz z eksportu domu maklerskiego (XTB, mBank, Revolut,
 Interactive Brokers).</p>
-<figure class="shot"><img src="img/art-inwestycje.png" alt="Inwestycje: wartość portfela miesiąc po miesiącu obok wpłat i wypłat" width="1100" height="696" loading="lazy"></figure>
+<figure class="shot"><img src="img/art-inwestycje.png" alt="Inwestycje: wartość portfela miesiąc po miesiącu obok wpłat i wypłat" width="740" height="600" loading="lazy"></figure>
 
 <h3>Wydatki i budżety</h3>
 <p>Widzisz, na co idą pieniądze, i ustawiasz budżet dla kategorii: na miesiąc albo na rok, na przykład na wakacje.</p>
-<figure class="shot"><img src="img/art-budzet.png" alt="Budżety: wydatki w miesiącu i w roku obok ustalonych limitów dla kategorii" width="1034" height="193" loading="lazy"></figure>
+<figure class="shot"><img src="img/art-budzet.png" alt="Budżety: wydatki w miesiącu i w roku obok ustalonych limitów dla kategorii" width="700" height="202" loading="lazy"></figure>
 
 <h3>Podatki bez szukania po papierach</h3>
 <p>Roczne liczby do PIT-38 z akcji, ETF-ów i kryptowalut, lista ulg z limitami i lista spraw do załatwienia przed
 30 kwietnia.</p>
-<figure class="shot"><img src="img/art-sezon.png" alt="Sezon podatkowy: lista spraw do zeznań za rok z kwotami do PIT-38 i terminem" width="1100" height="696" loading="lazy"></figure>
+<figure class="shot"><img src="img/art-sezon.png" alt="Sezon podatkowy: lista spraw do zeznań za rok z kwotami do PIT-38 i terminem" width="740" height="600" loading="lazy"></figure>
 
 <h3>Firma obok domu</h3>
 <p>Faktury (także pobierane z KSeF), ZUS, podatek i VAT dla jednoosobowej działalności. Widzisz, ile z firmy zostaje
 dla domu i co trzeba zapłacić w najbliższych tygodniach.</p>
-<figure class="shot"><img src="img/art-firma.png" alt="Firma: przychód w roku do tej pory, podatki i składki, najbliższe płatności i niezapłacone faktury" width="1100" height="696" loading="lazy"></figure>
+<figure class="shot"><img src="img/art-firma.png" alt="Firma: przychód w roku do tej pory, podatki i składki, najbliższe płatności i niezapłacone faktury" width="740" height="600" loading="lazy"></figure>
 <p class="small">Każda liczba w aplikacji — prognozy, zwroty, podatki — to wyliczenie z tego, co wpisałeś, a nie porada.
 Przed złożeniem zeznania sprawdź liczby podatkowe z formularzami.</p>
 <p class="again"><a class="btn" href="download.html#pl">Pobierz na Windows</a> <span class="small">90 dni za darmo, bez podawania karty</span></p>
@@ -71,7 +72,7 @@ Przed złożeniem zeznania sprawdź liczby podatkowe z formularzami.</p>
 <h3>Cele i podsumowanie roku</h3>
 <p>Cele, plan na lata, comiesięczne przypomnienie i notatki na wykresie („kupiliśmy samochód”). Na koniec roku
 podsumowanie: o ile wzrósł majątek i skąd.</p>
-<figure class="shot"><img src="img/review-pl.png" alt="Podsumowanie roku: o ile wzrósł majątek netto i wykres miesiąc po miesiącu" width="1100" height="720" loading="lazy"></figure>
+<figure class="shot"><img src="img/review-pl.png" alt="Podsumowanie roku: o ile wzrósł majątek netto i wykres miesiąc po miesiącu" width="740" height="600" loading="lazy"></figure>
 
 <h3>Na telefonie</h3>
 <p>Sparuj telefon raz kodem przez Wi‑Fi i dodaj aplikację do ekranu głównego. Poza domem działa przez

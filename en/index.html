@@ -9,6 +9,7 @@
 <link rel="icon" type="image/png" href="../favicon.png"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../style.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Dorobek","applicationCategory":"FinanceApplication","operatingSystem":"Windows 10, Windows 11","inLanguage":"en","description":"A net worth and personal finance app for Polish households. The figures stay on the user's computer.","url":"https://dorobek.app/en/","offers":{"@type":"Offer","price":"149","priceCurrency":"PLN","description":"90 days free, then 149 zł a year"},"publisher":{"@type":"Organization","name":"Dorobek","url":"https://dorobek.app/"}}</script>
+<script src="../js/zoom.js" defer></script>
 </head><body id="top">
 <div id="en">
 <a class="brand" href="index.html#en"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="3.5" width="18" height="5" rx="2" fill="#c9a23a"/><rect x="3" y="9.5" width="18" height="5" rx="2" fill="#2c6a5c"/><rect x="3" y="15.5" width="18" height="5" rx="2" fill="#7fb3a4"/></svg>Dorobek</a>
@@ -30,55 +31,66 @@ link</a> and download it there.</p>
 <h2>One update a month, about a minute</h2>
 <p>Every balance starts from last month, so you only change what is different, then save. Type amounts the way you
 write them (<code>18 400,50</code>). If a figure looks like a slip, the app asks before saving.</p>
-<figure class="shot"><img src="../img/update.png" alt="Update: this month's balances, each next to last month's" width="1100" height="720" loading="lazy"></figure>
+<figure class="shot"><img src="../img/update.png" alt="Update: this month's balances, each next to last month's" width="740" height="600" loading="lazy"></figure>
 
 <h2>Drop in your statements and the app reads them</h2>
-<p>Nothing to retype. Drop the month's bank and card statements (PDF or CSV) in at once, and Dorobek reads the balance,
+<p>Nothing to retype. Drop the month's statements in at once, from accounts (PDF or CSV) and credit cards (PDF), and Dorobek reads the balance,
 spending and income, sorts them into categories and shows them as suggestions you approve before saving. The files
 are read on your computer and sent nowhere.</p>
+<figure class="shot"><img src="../img/app-statements.png" alt="Fill in: two statements read, with the balance, spending by category and income to approve" width="700" height="467" loading="lazy"></figure>
 <p><b>Rather not use files?</b> You can link your bank: balances and transactions then arrive by themselves, read-only,
 through Enable Banking. Today that needs an application of your own at Enable Banking, set up once in Settings. In
 the future you will link a bank straight from Dorobek, without that step.</p>
 <p class="again"><a class="btn" href="download.html#en">Download for Windows</a> <span class="small">90 days free, no card needed</span></p>
 
-<h2>What it does</h2>
+<h2>Simple at first, more when you want it</h2>
+<p>It starts with three screens: Home, Update and Settings. Switch the rest on in Settings, and off again without
+losing anything.</p>
+
+<h3>Investments priced for you</h3>
+<p>Shares, ETFs and crypto are priced for you, and other currencies converted at the day's exchange rate. Every holding
+has its return and dividends, on IKE and IKZE too. Bring the history in from a broker's export (XTB, mBank, Revolut,
+Interactive Brokers).</p>
+<figure class="shot"><img src="../img/app-investments.png" alt="Investments: the portfolio's value month by month next to what was paid in and taken out" width="740" height="600" loading="lazy"></figure>
+
+<h3>Spending and budgets</h3>
+<p>See where the money goes, and set a budget for a category: for a month, or for a year, for holidays say.</p>
+<figure class="shot"><img src="../img/app-budget.png" alt="Budgets: spending this month and this year next to the limit set for each category" width="700" height="201" loading="lazy"></figure>
+
+<h3>Taxes without digging through papers</h3>
+<p>The yearly figures for PIT-38 from shares, ETFs and crypto, the reliefs with their limits, and a list of what to
+settle before 30 April.</p>
+<figure class="shot"><img src="../img/app-tax-season.png" alt="Tax season: the list of what goes into the year's returns, with the PIT-38 figures and the date" width="740" height="600" loading="lazy"></figure>
+
+<h3>The business next to the household</h3>
+<p>Invoices (fetched from KSeF too), ZUS, tax and VAT for a Polish sole trader. See how much of the business is left
+for the household, and what has to be paid in the coming weeks.</p>
+<figure class="shot"><img src="../img/app-business.png" alt="Business: revenue so far this year, tax and contributions, and the year at this pace" width="740" height="600" loading="lazy"></figure>
+<p class="small">Every figure the app shows — projections, returns, tax — is a calculation from what you entered, not
+advice. Check tax figures against your forms before you file.</p>
+<p class="again"><a class="btn" href="download.html#en">Download for Windows</a> <span class="small">90 days free, no card needed</span></p>
+
+<h3>Goals and a year in review</h3>
+<p>Goals, a plan for the years ahead, a monthly reminder, and notes on the chart ("bought the car"). At the end of the
+year, a review: how much net worth grew, and where it came from.</p>
+<figure class="shot"><img src="../img/review.png" alt="The year in review: how much net worth grew, and a chart month by month" width="740" height="600" loading="lazy"></figure>
+
+<h3>On your phone</h3>
+<p>Pair your phone once over Wi‑Fi with a code, and add the app to the home screen. Away from home it works through
+the <a href="relay.html#en">relay</a>, which comes with the subscription.</p>
+<figure class="shot phone"><img src="../img/phone.png" alt="Dorobek on a phone: net worth and where the change came from" width="390" height="780" loading="lazy"></figure>
+
+<h2>And also</h2>
 <div class="cards">
 <section class="card"><h3>A year of history on day one</h3>
-<p>Give it a bank statement (a CSV of the last year) or a broker's export (XTB, mBank, Revolut, Interactive Brokers) and it works out each month, so Home starts with charts, not an empty screen. It's all read on your computer.</p></section>
+<p>Give it a bank statement (a CSV of the last year) or a broker's export and it works out each month, so Home starts with charts, not an empty screen.</p></section>
 <section class="card"><h3>Balances that move by themselves</h3>
 <p>Loans pay down with their payment and rate. A home or car changes by the yearly rate you give.</p></section>
-<section class="card"><h3>Investments priced for you</h3>
-<p>Shares, ETFs and crypto are priced for you, and other currencies converted at the day's exchange rate.</p></section>
-<section class="card"><h3>Goals and a year in review</h3>
-<p>Goals, a year in review, a monthly reminder, and notes on the chart ("bought the car").</p></section>
-<section class="card"><h3>On your phone at home</h3>
-<p>Pair your phone once over Wi‑Fi with a code, and add the app to the home screen.</p></section>
 <section class="card"><h3>Safe by default</h3>
 <p>A backup every day you use it, to a folder you choose (one that syncs to the cloud keeps a second copy), Undo after every change, and a password to encrypt everything if you want one.</p></section>
 <section class="card"><h3>Updates itself on Windows</h3>
 <p>It makes a backup first, and for a week you can go back to the version before.</p></section>
 </div>
-
-<figure class="shot phone"><img src="../img/phone.png" alt="Dorobek on a phone: net worth and where the change came from" width="390" height="780" loading="lazy"></figure>
-
-<h2>More, when you want it</h2>
-<p>It starts simple: three screens, Home, Update and Settings. Switch more on in Settings, and off again without
-losing anything:</p>
-<div class="cards small">
-<section class="card"><h3>Spending and budgets</h3>
-<p>With an analysis of where the money goes.</p></section>
-<section class="card"><h3>Investment detail</h3>
-<p>Every holding with its returns and dividends, IKE and IKZE.</p></section>
-<section class="card"><h3>A long-term plan</h3>
-<p>A plan for the years ahead, and several goals at once.</p></section>
-<section class="card"><h3>Investment taxes</h3>
-<p>The yearly figures for PIT-38, including crypto.</p></section>
-<section class="card"><h3>Business</h3>
-<p>Invoices, ZUS, tax and VAT for a Polish sole trader.</p></section>
-</div>
-<p class="small">Every figure the app shows — projections, returns, tax — is a calculation from what you entered, not
-advice. Check tax figures against your forms before you file.</p>
-<figure class="shot"><img src="../img/review.png" alt="The year in review: how much net worth grew, and a chart month by month" width="1100" height="720" loading="lazy"></figure>
 
 <h2 id="banks">Which banks and brokers it works with</h2>
 <p><b>Banks.</b> It recognises statements from mBank, PKO BP, ING, Santander, Pekao, Millennium, Alior, BNP Paribas,

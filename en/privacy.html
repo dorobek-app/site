@@ -43,14 +43,16 @@ optional), those go too.</li>
   read-only, through Enable Banking to your computer, with the consent you give your bank. With each read you
   start, the app passes Enable Banking your browser's name and language and the address the request came from on
   your computer: that is how the bank can tell that you are at the screen.</li>
-<li><b>Business → KSeF</b>: invoices you choose to send go to the Ministry of Finance's e-invoicing system (KSeF).</li>
+<li><b>Business → KSeF</b>: the app fetches your invoices from the Ministry of Finance's e-invoicing system (KSeF) to
+  your computer. KSeF receives only your NIP and the token you sign in with; the app sends no invoices there.</li>
 <li><b>AI help</b>, with your own Anthropic API key: the question and the figures, receipt or statement you ask about
   go to Anthropic to be read, and the answer comes back to your computer. Nothing is sent until you ask.</li>
 <li><b>Notifications on your phone</b>: the reminder text goes through your phone browser's push service (Google,
   Apple or Mozilla) to your phone.</li>
-<li><b>Away from home</b>: Tailscale is your own network; the <a href="relay.html#en">phone relay</a> passes an encrypted
-  connection it can't read, and the app checks the public certificate log (<code>crt.sh</code>) for your relay
-  address. The relay's own privacy page says what it sees and keeps.</li>
+<li><b>Away from home</b>: the <a href="relay.html#en">phone relay</a> passes an encrypted connection it can't read,
+  and the app checks the public certificate log (<code>crt.sh</code>) for your relay address. The relay's own
+  privacy page says what it sees and keeps. If you choose Tailscale instead of the relay, the connection goes
+  through your own Tailscale network.</li>
 </ul>
 
 <h2 id="reports">When you report a problem</h2>

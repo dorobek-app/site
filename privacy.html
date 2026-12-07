@@ -43,15 +43,16 @@ nieobowiązkowe), one też tam trafiają.</li>
   i transakcje, tylko do odczytu, przez Enable Banking do Twojego komputera, za zgodą, którą dajesz bankowi.
   Przy każdym odczycie, który uruchamiasz, aplikacja przekazuje Enable Banking nazwę i język Twojej przeglądarki
   oraz adres, z którego przyszło żądanie na Twoim komputerze: tak bank rozpoznaje, że to Ty jesteś przy ekranie.</li>
-<li><b>Firma → KSeF</b>: faktury, które wyślesz, trafiają do Krajowego Systemu e-Faktur Ministerstwa Finansów.</li>
+<li><b>Firma → KSeF</b>: aplikacja pobiera Twoje faktury z Krajowego Systemu e-Faktur Ministerstwa Finansów na Twój
+  komputer. Do KSeF trafia tylko Twój NIP i token, którym się logujesz; aplikacja nie wysyła tam żadnych faktur.</li>
 <li><b>Pomoc AI</b>, z Twoim własnym kluczem API Anthropic: pytanie oraz dane, paragon lub wyciąg, o które pytasz,
   trafiają do Anthropic do odczytania, a odpowiedź wraca na Twój komputer. Nic nie jest wysyłane, dopóki nie zapytasz.</li>
 <li><b>Powiadomienia na telefonie</b>: treść przypomnienia idzie przez usługę powiadomień przeglądarki w telefonie
   (Google, Apple lub Mozilla).</li>
-<li><b>Poza domem</b>: Tailscale to Twoja własna sieć; <a href="relay.html#pl">przekaźnik</a> przekazuje szyfrowane
-  połączenie, którego nie może odczytać, a aplikacja sprawdza w publicznym rejestrze certyfikatów
-  (<code>crt.sh</code>) adres Twojego przekaźnika. Co przekaźnik widzi i przechowuje, mówi jego własna strona
-  o prywatności.</li>
+<li><b>Poza domem</b>: <a href="relay.html#pl">przekaźnik</a> przekazuje szyfrowane połączenie, którego nie może
+  odczytać, a aplikacja sprawdza w publicznym rejestrze certyfikatów (<code>crt.sh</code>) adres Twojego
+  przekaźnika. Co przekaźnik widzi i przechowuje, mówi jego własna strona o prywatności. Jeśli zamiast przekaźnika
+  wybierzesz Tailscale, połączenie idzie przez Twoją własną sieć w Tailscale.</li>
 </ul>
 
 <h2 id="zgloszenia">Gdy zgłosisz problem</h2>
