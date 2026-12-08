@@ -13,7 +13,8 @@
 <nav><a href="index.html#en">Home</a> · <a href="download.html#en">Download</a> · <a href="relay.html#en">Phone relay</a> · <a href="help.html#en">Help</a> · <a href="privacy.html#en">Privacy</a> · <a href="../privacy.html#pl" lang="pl" hreflang="pl">Polski</a></nav>
 
 <h1>Privacy: what the app sends where</h1>
-<p>Your figures stay on your computer. The app has no account, no analytics and no advertising, and it never sends
+<p>Your figures stay on your computer. The app has no account and no advertising, counts nothing for us without your
+<a href="#usage">consent</a>, and it never sends
 your amounts, names or notes anywhere unless you switch on one of the optional services below and use it.</p>
 
 <h2>What it fetches by itself</h2>
@@ -61,6 +62,15 @@ you gave one for a reply, and, unless you leave them out, diagnostics with no am
 the app shows in full before sending. It passes through the licence server, which emails it to us (Scaleway, EU) and
 deletes it as soon as it's sent; it carries no id of your computer. We keep it as long as we need to answer and fix
 the problem, 24 months at most. If the app can't send it, it offers an email from your own mail program.</p>
+
+<h2 id="usage">Usage counts, if you agree</h2>
+<p>Off by default. The app asks once, after a month of use, and you can change your mind in Settings → Privacy. If you
+agree, once a month it sends the licence server: the month, the app's version, language, system (Windows, Mac, Linux),
+the features switched on, and on how many days that month each screen was opened. Never amounts, names, accounts or
+notes; before you agree you can see exactly what would be sent. The server stores the row without your computer's id.
+Until the end of the following month it keeps a one-way hash so one computer counts once, then deletes it, after which
+rows can't be linked to each other or to you. Rows are deleted after 25 months. Once you withdraw, nothing more is
+sent; rows already sent can't be found, since nothing in them points to you.</p>
 
 <h2>This website</h2>
 <p>It sets no cookies, has no trackers and loads no fonts, scripts or images from other sites. It's hosted on GitHub
