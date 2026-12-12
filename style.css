@@ -18,6 +18,10 @@ hr{margin:3rem 0;border:0;border-top:2px solid #d6dcd9}
 figure.shot{margin:1.4rem 0}
 .shot img{display:block;max-width:100%;height:auto;border:1px solid #d6dcd9;border-radius:.6rem;box-shadow:0 2px 10px rgba(21,32,30,.08)}
 .shot.phone img{max-width:min(100%,300px);margin:0 auto;border-radius:1.2rem}
+/* The film on the home page (tools/film_cut.swift): a plain video, as wide as the column, that loads only when played. */
+figure.film{margin:1.4rem 0}
+.film video{display:block;width:100%;height:auto;border:1px solid #d6dcd9;border-radius:.6rem;box-shadow:0 2px 10px rgba(21,32,30,.08);background:#edf1ee}
+.film figcaption{margin-top:.5rem;font-size:.9rem;color:#5b6b67}
 /* js/zoom.js: a click fills the window with the picture, the next click puts it back. */
 .shot img{cursor:zoom-in}
 .shot img.zoomed{position:fixed;top:0;left:0;z-index:5;box-sizing:border-box;width:100%;height:100%;max-width:none;margin:0;padding:.5rem;object-fit:contain;background:rgba(15,21,20,.92);border:0;border-radius:0;box-shadow:none;cursor:zoom-out}
@@ -41,7 +45,7 @@ dd{margin:.2rem 0 0}
 .signup label{flex-basis:100%;font-weight:600}
 .signup input[type=email]{flex:1 1 12rem;min-width:0;font:inherit;padding:.5rem .7rem;border:1px solid #b9c3bf;border-radius:.5rem;background:#fff;color:inherit}
 .signup button{font:inherit;font-weight:600;padding:.55rem 1rem;border:0;border-radius:.5rem;background:#2c6a5c;color:#fff;cursor:pointer}
-@media (prefers-color-scheme:dark){body{background:#0f1514;color:#e3ebe7}.points li::before{color:#6db8a4}.card{background:#161f1d;border-color:#2a3735;border-top-color:#3f8a77}a{color:#6db8a4}nav,hr,footer{border-color:#2a3735}.small,footer{color:#97a9a4}.shot img{border-color:#2a3735}.btn{background:#3f8a77;color:#fff}.note{background:#262212;border-color:#a8871d}.signup input[type=email]{background:#1a2321;border-color:#3a4a47}.signup button{background:#3f8a77}}
+@media (prefers-color-scheme:dark){body{background:#0f1514;color:#e3ebe7}.points li::before{color:#6db8a4}.card{background:#161f1d;border-color:#2a3735;border-top-color:#3f8a77}a{color:#6db8a4}nav,hr,footer{border-color:#2a3735}.small,footer{color:#97a9a4}.shot img{border-color:#2a3735}.film video{border-color:#2a3735}.film figcaption{color:#97a9a4}.btn{background:#3f8a77;color:#fff}.note{background:#262212;border-color:#a8871d}.signup input[type=email]{background:#1a2321;border-color:#3a4a47}.signup button{background:#3f8a77}}
 /* The articles (zmiany-2027/): the date they were checked, figures still awaiting a final act, tables that fit a phone,
    the update log and sources, and the calculator. */
 .meta{font-size:.9rem;color:#55625f;margin:-.4rem 0 1rem}
