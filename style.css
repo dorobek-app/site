@@ -18,6 +18,10 @@ hr{margin:3rem 0;border:0;border-top:2px solid #d6dcd9}
 figure.shot{margin:1.4rem 0}
 .shot img{display:block;max-width:100%;height:auto;border:1px solid #d6dcd9;border-radius:.6rem;box-shadow:0 2px 10px rgba(21,32,30,.08)}
 .shot.phone img{max-width:min(100%,300px);margin:0 auto;border-radius:1.2rem}
+/* An article's illustration (img/ill-*.svg, tools/site_illustration.py): a drawing on the brand's paper colour, not a
+   screen, so it has no zoom; the rounded corners keep it a card on the dark theme too. */
+figure.ill{margin:1.2rem 0}
+.ill img{display:block;max-width:100%;height:auto;border-radius:.6rem}
 /* The film on the home page (tools/film_cut.swift): a plain video, as wide as the column, that loads only when played. */
 figure.film{margin:1.4rem 0}
 .film video{display:block;width:100%;height:auto;border:1px solid #d6dcd9;border-radius:.6rem;box-shadow:0 2px 10px rgba(21,32,30,.08);background:#edf1ee}
