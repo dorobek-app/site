@@ -65,6 +65,7 @@ td.n,th.n{text-align:right;overflow-wrap:normal}
 .log,.sources{font-size:.92rem}
 .more{margin:1.6rem 0;padding-top:.8rem;border-top:1px solid #d6dcd9}
 .cta{margin:2rem 0;padding:1rem;border-radius:.6rem;background:#e7f0ec}
+.inapp{margin:1.6rem 0;padding:.6rem 1rem;border-left:4px solid #2c6a5c;background:#e7f0ec;font-size:.95rem}
 form.calc{margin:1rem 0;padding:1rem;border:1px solid #d6dcd9;border-radius:.6rem}
 form.calc label{display:block;margin:.6rem 0 .2rem;font-weight:600}
 form.calc input,form.calc select,form.calc button{font:inherit;max-width:100%}
@@ -73,4 +74,4 @@ form.calc .check{font-weight:400}
 form.calc button{margin-top:.8rem;padding:.5rem 1rem;border:0;border-radius:.5rem;background:#2c6a5c;color:#fff;font-weight:600;cursor:pointer}
 output.result{display:block;margin-top:1rem}
 .total{font-size:1.25rem;font-weight:700}
-@media (prefers-color-scheme:dark){.meta{color:#97a9a4}.more{border-color:#2a3735}.draft{background:#262212;border-color:#a8871d}th,td,form.calc{border-color:#2a3735}.cta{background:#18241f}form.calc input[inputmode],form.calc select{background:#17201e;color:#e3ebe7;border-color:#3d4d49}form.calc button{background:#3f8a77}}
+@media (prefers-color-scheme:dark){.meta{color:#97a9a4}.more{border-color:#2a3735}.draft{background:#262212;border-color:#a8871d}th,td,form.calc{border-color:#2a3735}.cta{background:#18241f}.inapp{background:#18241f;border-color:#3f8a77}form.calc input[inputmode],form.calc select{background:#17201e;color:#e3ebe7;border-color:#3d4d49}form.calc button{background:#3f8a77}}
