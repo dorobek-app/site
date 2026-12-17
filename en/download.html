@@ -8,14 +8,24 @@
 <meta property="og:site_name" content="Dorobek"><meta property="og:type" content="website"><meta property="og:image" content="https://dorobek.app/img/share.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="../favicon.png"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <script src="../js/od.js" defer></script>
+<script src="../js/system.js" defer></script>
 <link rel="stylesheet" href="../style.css"></head><body id="top">
 <div id="en">
 <a class="brand" href="index.html#en"><svg viewBox="14 13 72 72" width="22" height="22" aria-hidden="true"><g stroke-width="5" stroke-linejoin="round"><path d="M37.5 29.5h25l6 15.5h-37z" fill="#c39a3a" stroke="#c39a3a"/><path d="M27.5 53H46v15.5H19.5z" fill="#2c6a5c" stroke="#2c6a5c"/><path d="M54 53h18.5l8 15.5H54z" fill="#7fb0a2" stroke="#7fb0a2"/></g></svg>Dorobek</a>
 <nav><a href="index.html#en">Home</a> · <a href="download.html#en">Download</a> · <a href="relay.html#en">Phone relay</a> · <a href="help.html#en">Help</a> · <a href="privacy.html#en">Privacy</a> · <a href="../download.html#pl" lang="pl" hreflang="pl">Polski</a></nav>
 
 <h1>Download Dorobek</h1>
-<p><a class="btn" href="https://github.com/dorobek-app/releases/releases/latest/download/Dorobek-Setup.exe">Windows</a> <a class="btn" href="https://github.com/dorobek-app/releases/releases/latest/download/Dorobek-apple-silicon.dmg">Mac with Apple silicon (M1 and later)</a>
-<a class="btn" href="https://github.com/dorobek-app/releases/releases/latest/download/Dorobek-intel.dmg">Mac with Intel</a></p>
+<form class="signup onphone" method="post" action="https://licence.dorobek.app/v1/link">
+<input type="hidden" name="lang" value="en"><input type="hidden" name="od" value="">
+<label for="link-email-en">On your phone? Dorobek installs on a computer. We'll send you the link to this page:</label>
+<input id="link-email-en" type="email" name="email" required maxlength="254" autocomplete="email">
+<button type="submit">Send me the link</button>
+</form>
+<p class="small onphone">We send one email and don't keep the address (<a href="privacy.html#link">privacy</a>).
+Rather not give it? <a href="mailto:?subject=Dorobek&amp;body=https%3A%2F%2Fdorobek.app%2Fen%2Fdownload.html">Email the link to yourself</a>.</p>
+<p><a class="btn" href="https://github.com/dorobek-app/releases/releases/latest/download/Dorobek-Setup.exe" data-os="windows">Windows</a> <a class="btn" href="https://github.com/dorobek-app/releases/releases/latest/download/Dorobek-apple-silicon.dmg" data-os="mac-apple">Mac with Apple silicon (M1 and later)</a>
+<a class="btn" href="https://github.com/dorobek-app/releases/releases/latest/download/Dorobek-intel.dmg" data-os="mac-intel">Mac with Intel</a></p>
+<p class="small" id="system" hidden></p>
 <p class="note" id="od" hidden></p>
 <p class="small">No sign-up: download it and start. An email address is never needed; the app offers, later on, to
 remind you before the trial ends, if you'd like that.</p>
@@ -24,24 +34,27 @@ remind you before the trial ends, if you'd like that.</p>
 <p class="small"><b>Which Mac?</b> Apple menu → <b>About This Mac</b>: "Chip Apple M…" is a Mac with Apple silicon, "Processor Intel"
 is a Mac with Intel.</p>
 
-<h2>A warning the first time you open it</h2>
-<p class="note">The Windows installer isn't code-signed yet. Signing tells the system who made a program; until it's
-done, Windows warns you the first time. The program is the same either way. The Mac version is signed and checked
-by Apple, so it opens without a warning.</p>
+<h2>What happens next</h2>
+<ol>
+<li><b>Open the file you downloaded.</b> On Windows it's an installer; on a Mac, open the <code>.dmg</code> and drag
+  Dorobek to Applications.</li>
+<li><b>Start Dorobek.</b> The app opens in your browser and a small icon appears near the clock (the menu bar on a
+  Mac). There is no window to keep open.</li>
+<li><b>Begin with your bank statements.</b> The <a href="help.html#en">first steps</a> take a few minutes, and your
+  data stays on your computer.</li>
+</ol>
+
+<h2 id="first-time">The first time you open it</h2>
 <h3>Windows</h3>
+<p>The Windows installer isn't code-signed yet. Signing tells the system who made a program; until it's done, Windows
+warns you the first time. The program is the same either way.</p>
 <ul>
 <li>Your browser may say the file <i>isn't commonly downloaded</i>: choose <b>Keep</b> (in Edge, under ⋯).</li>
 <li>Windows SmartScreen shows <b>“Windows protected your PC”</b>. Choose <b>More info</b>, then <b>Run anyway</b>.</li>
 </ul>
 <h3>Mac</h3>
-<ul>
-<li>Open the <code>.dmg</code> and drag Dorobek to Applications.</li>
-<li>The first time you open it, macOS asks whether to open an app downloaded from the internet: choose <b>Open</b>.</li>
-</ul>
-
-<h2>Starting it</h2>
-<p>A small icon appears near the clock (the menu bar on a Mac) and the app opens in your browser. There is no window to
-keep open. The <a href="help.html#en">first steps</a> take a few minutes.</p>
+<p>The Mac version is signed and checked by Apple, so it opens without a warning. The first time you open it, macOS
+asks whether to open an app downloaded from the internet: choose <b>Open</b>.</p>
 
 <h2>New versions</h2>
 <ul>

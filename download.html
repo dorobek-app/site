@@ -8,13 +8,23 @@
 <meta property="og:site_name" content="Dorobek"><meta property="og:type" content="website"><meta property="og:image" content="https://dorobek.app/img/share.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <script src="js/od.js" defer></script>
+<script src="js/system.js" defer></script>
 <link rel="stylesheet" href="style.css"></head><body id="top">
 <div id="pl">
 <a class="brand" href="index.html#pl"><svg viewBox="14 13 72 72" width="22" height="22" aria-hidden="true"><g stroke-width="5" stroke-linejoin="round"><path d="M37.5 29.5h25l6 15.5h-37z" fill="#c39a3a" stroke="#c39a3a"/><path d="M27.5 53H46v15.5H19.5z" fill="#2c6a5c" stroke="#2c6a5c"/><path d="M54 53h18.5l8 15.5H54z" fill="#7fb0a2" stroke="#7fb0a2"/></g></svg>Dorobek</a>
 <nav><a href="index.html#pl">Start</a> · <a href="download.html#pl">Pobierz</a> · <a href="relay.html#pl">Przekaźnik</a> · <a href="help.html#pl">Pomoc</a> · <a href="zmiany-2027/">Zmiany 2027</a> · <a href="privacy.html#pl">Prywatność</a> · <a href="en/download.html" lang="en" hreflang="en">English</a></nav>
 <h1>Pobierz Dorobek</h1>
-<p><a class="btn" href="https://github.com/dorobek-app/releases/releases/latest/download/Dorobek-Setup.exe">Windows</a> <a class="btn" href="https://github.com/dorobek-app/releases/releases/latest/download/Dorobek-apple-silicon.dmg">Mac z procesorem Apple (M1 i nowsze)</a>
-<a class="btn" href="https://github.com/dorobek-app/releases/releases/latest/download/Dorobek-intel.dmg">Mac z procesorem Intel</a></p>
+<form class="signup onphone" method="post" action="https://licence.dorobek.app/v1/link">
+<input type="hidden" name="lang" value="pl"><input type="hidden" name="od" value="">
+<label for="link-email-pl">Jesteś na telefonie? Dorobek instaluje się na komputerze. Wyślemy Ci link do tej strony:</label>
+<input id="link-email-pl" type="email" name="email" required maxlength="254" autocomplete="email">
+<button type="submit">Wyślij mi link</button>
+</form>
+<p class="small onphone">Wyślemy jeden e-mail i nie zapisujemy adresu (<a href="privacy.html#link">prywatność</a>).
+Wolisz go nie podawać? <a href="mailto:?subject=Dorobek&amp;body=https%3A%2F%2Fdorobek.app%2Fdownload.html">Wyślij link do siebie</a>.</p>
+<p><a class="btn" href="https://github.com/dorobek-app/releases/releases/latest/download/Dorobek-Setup.exe" data-os="windows">Windows</a> <a class="btn" href="https://github.com/dorobek-app/releases/releases/latest/download/Dorobek-apple-silicon.dmg" data-os="mac-apple">Mac z procesorem Apple (M1 i nowsze)</a>
+<a class="btn" href="https://github.com/dorobek-app/releases/releases/latest/download/Dorobek-intel.dmg" data-os="mac-intel">Mac z procesorem Intel</a></p>
+<p class="small" id="system" hidden></p>
 <p class="note" id="od" hidden></p>
 <p class="small">Bez rejestracji: pobierz i zacznij używać. Adres e-mail nie jest potrzebny; później będziesz mógł
 się zarejestrować, jeśli zechcesz.</p>
@@ -23,25 +33,28 @@ się zarejestrować, jeśli zechcesz.</p>
 <p class="small"><b>Który Mac?</b> Menu Apple → <b>Ten Mac</b>: „Czip Apple M…” to Mac z procesorem Apple, „Procesor Intel” to
 Mac z procesorem Intel.</p>
 
-<h2>Ostrzeżenie przy pierwszym uruchomieniu</h2>
-<p class="note">Instalator na Windows nie jest jeszcze podpisany cyfrowo. Podpis mówi systemowi, kto stworzył program;
-dopóki go nie ma, Windows ostrzega przy pierwszym uruchomieniu. Program jest ten sam. Wersja na Maca jest podpisana
-i sprawdzona przez Apple, więc otwiera się bez ostrzeżenia.</p>
+<h2>Co dalej</h2>
+<ol>
+<li><b>Otwórz pobrany plik.</b> Na Windows to instalator; na Macu otwórz plik <code>.dmg</code> i przeciągnij Dorobek
+  do folderu Aplikacje.</li>
+<li><b>Uruchom Dorobek.</b> Aplikacja otworzy się w przeglądarce, a przy zegarze (na Macu na pasku menu) pojawi się
+  mała ikona. Nie trzeba trzymać otwartego okna.</li>
+<li><b>Zacznij od wyciągów z banku.</b> <a href="help.html#pl">Pierwsze kroki</a> zajmują kilka minut, a Twoje dane
+  zostają na Twoim komputerze.</li>
+</ol>
+
+<h2 id="pierwsze-uruchomienie">Pierwsze uruchomienie</h2>
 <h3>Windows</h3>
+<p>Instalator na Windows nie jest jeszcze podpisany cyfrowo. Podpis mówi systemowi, kto stworzył program; dopóki go
+nie ma, Windows ostrzega przy pierwszym uruchomieniu. Program jest ten sam.</p>
 <ul>
 <li>Przeglądarka może napisać, że plik <i>nie jest często pobierany</i>: wybierz <b>Zachowaj</b> (w Edge pod ⋯).</li>
 <li>Windows SmartScreen pokaże <b>„System Windows ochronił ten komputer”</b>. Wybierz <b>Więcej informacji</b>, a potem
   <b>Uruchom mimo to</b>.</li>
 </ul>
 <h3>Mac</h3>
-<ul>
-<li>Otwórz plik <code>.dmg</code> i przeciągnij Dorobek do folderu Aplikacje.</li>
-<li>Przy pierwszym uruchomieniu macOS zapyta, czy otworzyć aplikację pobraną z internetu: wybierz <b>Otwórz</b>.</li>
-</ul>
-
-<h2>Uruchamianie</h2>
-<p>Przy zegarze (na Macu na pasku menu) pojawi się mała ikona, a aplikacja otworzy się w przeglądarce. Nie trzeba
-trzymać otwartego okna. <a href="help.html#pl">Pierwsze kroki</a> zajmują kilka minut.</p>
+<p>Wersja na Maca jest podpisana i sprawdzona przez Apple, więc otwiera się bez ostrzeżenia. Przy pierwszym
+uruchomieniu macOS zapyta, czy otworzyć aplikację pobraną z internetu: wybierz <b>Otwórz</b>.</p>
 
 <h2>Nowe wersje</h2>
 <ul>

@@ -25,8 +25,14 @@ domowych. Pokazuje, ile masz, minus ile jesteś winien, jak to się zmienia co m
 <li><b>Zrobiona dla Polski</b>: wyciągi polskich banków, IKE i IKZE, PIT-38, ZUS i KSeF.</li>
 </ul>
 <p><a class="btn" href="download.html#pl">Pobierz na Windows lub Maca</a> <a href="#cena">90 dni za darmo, potem 149 zł rocznie</a></p>
-<p class="small onphone">Czytasz na telefonie? Dorobek instaluje się na komputerze: <a href="mailto:?subject=Dorobek&amp;body=https%3A%2F%2Fdorobek.app%2Fdownload.html">wyślij sobie link
-e-mailem</a> i pobierz go tam.</p>
+<form class="signup onphone" method="post" action="https://licence.dorobek.app/v1/link">
+<input type="hidden" name="lang" value="pl"><input type="hidden" name="od" value="">
+<label for="link-email-pl">Czytasz na telefonie? Dorobek instaluje się na komputerze. Wyślemy Ci link do pobrania:</label>
+<input id="link-email-pl" type="email" name="email" required maxlength="254" autocomplete="email">
+<button type="submit">Wyślij mi link</button>
+</form>
+<p class="small onphone">Wyślemy jeden e-mail i nie zapisujemy adresu (<a href="privacy.html#link">prywatność</a>).
+Wolisz go nie podawać? <a href="mailto:?subject=Dorobek&amp;body=https%3A%2F%2Fdorobek.app%2Fdownload.html">Wyślij link do siebie</a>.</p>
 <figure class="shot"><img src="img/home-pl.png" alt="Przegląd: majątek netto, zmiana od zeszłego miesiąca i jej przyczyny, co posiadasz i ile jesteś winien" width="1100" height="1000"></figure>
 <figure class="film"><video controls muted preload="none" playsinline poster="film/dorobek-pl.png" width="1280" height="864" aria-label="Film: aktualizacja miesiąca w Dorobku, od wrzucenia wyciągów do nowego majątku netto"><source src="film/dorobek-pl.mp4" type="video/mp4"><a href="film/dorobek-pl.mp4">Pobierz film (MP4, 2 MB)</a></video>
 <figcaption>Film, 38 sekund, bez dźwięku, z napisami: dwa wyciągi z banku, jeden zapis i nowy majątek netto, potem budżet, inwestycje i firma. Dane na filmie są zmyślone.</figcaption></figure>
