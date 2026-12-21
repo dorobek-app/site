@@ -46,9 +46,13 @@ nieobowiązkowe), one też tam trafiają.</li>
   oraz adres, z którego przyszło żądanie na Twoim komputerze: tak bank rozpoznaje, że to Ty jesteś przy ekranie.</li>
 <li><b>Firma → KSeF</b>: aplikacja pobiera Twoje faktury z Krajowego Systemu e-Faktur Ministerstwa Finansów na Twój
   komputer. Do KSeF trafia tylko Twój NIP i token, którym się logujesz; aplikacja nie wysyła tam żadnych faktur.</li>
-<li><b>Pomoc AI</b>, z Twoim własnym kluczem API Anthropic: pytanie oraz dane, paragon lub wyciąg, o które pytasz,
+<li><b>Pomoc AI</b>, z Twoim własnym kluczem API Anthropic: pytanie oraz dane, paragon, faktura (lub jej opis) lub wyciąg, o które pytasz,
   trafiają do Anthropic do odczytania, a odpowiedź wraca na Twój komputer. Nic nie jest wysyłane, dopóki nie zapytasz.</li>
-
+<li><b>Zapytaj Dorobka</b> (pomoc AI w ramach subskrypcji, wyłączona, dopóki jej nie włączysz): Twoje pytanie o aplikację
+  i nazwa otwartego ekranu idą przez nasz serwer licencji do Anthropic (Claude), a odpowiedź wraca na Twój komputer.
+  Nasz serwer niczego z tego nie zapisuje; liczy tylko koszt odpowiedzi w miesiącu, dla limitu subskrypcji. Anthropic
+  nie uczy na tym modeli i usuwa to w ciągu 30 dni, chyba że jego zabezpieczenia to oznaczą albo prawo wymaga dłużej; może to przetwarzać poza UE, na podstawie standardowych klauzul
+  umownych UE. Nic nie jest wysyłane, dopóki nie zapytasz.</li>
 <li><b>Powiadomienia na telefonie</b>: treść przypomnienia idzie przez usługę powiadomień przeglądarki w telefonie
   (Google, Apple lub Mozilla).</li>
 <li><b>Poza domem</b>: <a href="relay.html#pl">przekaźnik</a> przekazuje szyfrowane połączenie, którego nie może
@@ -59,8 +63,10 @@ nieobowiązkowe), one też tam trafiają.</li>
 
 <h2 id="zgloszenia">Gdy zgłosisz problem</h2>
 <p>Zgłoszenie wysłane z aplikacji (<i>Zgłoś problem</i> w Ustawieniach lub Pomocy) zawiera to, co napiszesz, adres
-e-mail, jeśli go podasz do odpowiedzi, i — jeśli ich nie usuniesz — dane diagnostyczne bez kwot, nazw i numerów kont,
-które aplikacja pokazuje w całości przed wysłaniem. Przechodzi przez serwer licencji, który przesyła je nam e-mailem
+e-mail, jeśli go podasz do odpowiedzi, który aplikacja zapamiętuje do kolejnych zgłoszeń, dopóki nie wybierzesz <i>Zapomnij</i>, i — jeśli ich nie usuniesz — dane diagnostyczne bez kwot, nazw i numerów kont,
+które aplikacja pokazuje w całości przed wysłaniem: wśród nich to, co pokazywał ekran, z którego przyszło zgłoszenie,
+w liczbach (ile miesięcy, kont czy transakcji, nigdy ich kwoty), oraz kilka ostatnich kroków w aplikacji, opisanych
+nazwami jej ekranów i przycisków. Przechodzi przez serwer licencji, który przesyła je nam e-mailem
 (Scaleway, UE) i usuwa od razu po wysłaniu; nie ma w nim identyfikatora Twojego komputera. Przechowujemy je tak długo,
 jak trzeba, żeby odpowiedzieć i poprawić błąd, najdłużej 24 miesiące. Jeśli aplikacja nie może go wysłać, proponuje
 e-mail z Twojego programu pocztowego.</p>
@@ -79,7 +85,7 @@ Ciebie.</p>
 <p>Tylko dla testerów z kodem beta, domyślnie wyłączone. Aplikacja pyta raz, na ekranie głównym (nigdy na pierwszym
 ekranie), a zdanie zmienisz w Ustawieniach. Jeśli się zgodzisz, raz dziennie wysyła na serwer licencji, ile razy danego
 dnia wydarzyło się coś z ustalonej listy: otwarte ekrany i włączone funkcje, import wyciągu (bank, rodzaj pliku i czy
-się udał), wyszukiwania bez wyników, cofnięcia, eksporty, otwarcie Pomocy z danego ekranu, szybkie przechodzenie między
+się udał), zapisanie miesiąca (że się odbyło i czy to bieżący, poprzedni, wcześniejszy czy późniejszy miesiąc, nigdy jego kwoty; jeśli Twoja zgoda jest sprzed wersji, która to dodała, dopiero gdy zgodzisz się na to osobno), wyszukiwania bez wyników, cofnięcia, eksporty, otwarcie Pomocy z danego ekranu, szybkie przechodzenie między
 ekranami oraz błędy (tylko ich rodzaj i miejsce w aplikacji, nigdy treść), a także wersję aplikacji, język i system.
 Nigdy kwot, nazw, numerów kont, opisów ani niczego, co wpisujesz; przed zgodą i w każdej chwili później zobaczysz
 dokładnie to, co czeka na wysłanie. Dane trafiają pod losowym numerem testera (np. T-7F3KQ9), który aplikacja tworzy
@@ -88,9 +94,16 @@ To dane pseudonimowe: przy niewielkiej liczbie testerów możemy wiedzieć, kto 
 (art. 6 ust. 1 lit. a RODO). Wysyłanie kończy się samo w dniu premiery, 22 lutego 2027, a wszystkie dane z testów
 usuwamy 90 dni później. Przycisk <i>Usuń moje dane z testów</i> w Ustawieniach usuwa je od razu i wyłącza wysyłanie.</p>
 <p>W czasie testów aplikacja może też zapytać o ocenę ekranu (👍/👎), raz w tygodniu o dwa krótkie pytania, po dwóch
-tygodniach nieobecności o powód, a gdy wyciąg nie zostanie odczytany — zaproponować wysłanie jego układu: pierwszych
-wierszy, w których każde słowo to Aaa, a każda cyfra to 9 (zanim go wyślesz, zobaczysz go w całości). To, co wtedy
-napiszesz lub wyślesz, trafia do nas jak <a href="#zgloszenia">zgłoszenie</a>, z nazwą ekranu i numerem testera.</p>
+tygodniach nieobecności o powód, a gdy wyciąg nie zostanie odczytany, zostanie odczytany dopiero po
+wskazaniu kolumn albo inaczej, niż mówią podane na nim sumy — zaproponować wysłanie jego układu: pierwszych
+wierszy, w których każde słowo to Aaa, a każda cyfra to 9, wraz z — zależnie od przypadku — numerami wskazanych kolumn,
+informacją, która suma się nie zgadza, ile wierszy odczytano i pominięto i czy to wyciąg karty, oraz bankiem odgadniętym
+przez aplikację (możesz go poprawić lub usunąć), nigdy z kwotą (zanim go wyślesz, zobaczysz go w całości). To, co wtedy
+napiszesz lub wyślesz, trafia do nas jak <a href="#zgloszenia">zgłoszenie</a>, z nazwą ekranu i numerem testera. Każdy
+ekran ma też przycisk <i>Zgłoś coś</i>, a zgłoszenie z ekranu może zawierać jego obraz, jeśli to zaznaczysz: każda
+cyfra jest na nim pokazana jako •, a wykresy i paski są pominięte, chyba że zaznaczysz też pokazanie kwot; nazwy i opisy
+z ekranu są widoczne, a obraz zobaczysz przed wysłaniem. Trafia do nas jako załącznik e-maila ze zgłoszeniem
+i przechowujemy go tak jak zgłoszenia.</p>
 
 <h2>Ta strona</h2>
 <p>Nie używa ciasteczek, nie ma narzędzi śledzących i nie wczytuje czcionek, skryptów ani obrazów z innych stron.
