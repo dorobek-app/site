@@ -1,14 +1,32 @@
 /* The product website. Same look as networth/relay/pages/style.css, plus a few pieces the site needs (screenshot
-   placeholders, download buttons, a footer). No outside fonts, images or scripts: everything is in this file. */
+   placeholders, download buttons, a footer). No outside fonts, images or scripts: this file and the site's own fonts/. */
+/* The brand's typefaces (networth/BRAND.md), the same files as the app's, served from the site itself: Bricolage
+   Grotesque for headlines and the name, Manrope for the rest. Until they arrive the system's typeface shows. */
+@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:200 800;font-display:swap;src:url(fonts/bricolage-grotesque-latin-opsz-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:200 800;font-display:swap;src:url(fonts/bricolage-grotesque-latin-ext-opsz-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:200 800;font-display:swap;src:url(fonts/manrope-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:200 800;font-display:swap;src:url(fonts/manrope-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
 *,*::before,*::after{box-sizing:border-box}
-body{font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;max-width:44rem;margin:0 auto;padding:1.5rem 1.2rem 4rem;color:#15201e;background:#f7f8f6;overflow-wrap:break-word}
-h1{font-size:1.7rem;line-height:1.25;margin:1.6rem 0 .8rem}
-h2{font-size:1.15rem;margin:1.6rem 0 .4rem}
-h3{font-size:1rem;margin:1.2rem 0 .2rem}
-.brand{display:inline-flex;align-items:center;gap:.45rem;margin-bottom:.5rem;font-size:1.2rem;font-weight:700;color:inherit;text-decoration:none}
+/* A link into a page (#cena) stops below the menu, which stays at the top and would cover the heading. */
+html{scroll-padding-top:4.5rem}
+body{font:17px/1.6 Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;max-width:44rem;margin:0 auto;padding:1.5rem 1.2rem 4rem;color:#15201e;background:#f7f8f6;overflow-wrap:break-word}
+h1,h2,h3,.brand{font-family:"Bricolage Grotesque","Avenir Next","Segoe UI",system-ui,sans-serif;letter-spacing:-.01em}
+h1{font-size:1.9rem;line-height:1.2;margin:1.6rem 0 .8rem}
+h2{font-size:1.35rem;line-height:1.25;margin:2rem 0 .4rem}
+h3{font-size:1.1rem;line-height:1.3;margin:1.3rem 0 .2rem}
+.brand{display:inline-flex;align-items:center;gap:.45rem;margin-bottom:.2rem;font-size:1.3rem;font-weight:700;color:inherit;text-decoration:none}
 .onphone{display:none}
 @media (max-width:700px){.onphone{display:block}}
-nav{font-size:.95rem;padding-bottom:.6rem;border-bottom:1px solid #d6dcd9}
+/* The menu stays at the top while the page scrolls, with the download first, as a button. Each link is tall enough
+   for a finger; the dots between them (text in the pages) are hidden by the zero size, the links set their own. */
+nav{position:sticky;top:0;z-index:4;font-size:0;padding:.3rem 0;background:#f7f8f6;border-bottom:1px solid #d6dcd9}
+nav a{display:inline-block;vertical-align:middle;margin-right:1rem;padding:.6rem 0;font-size:.95rem;font-weight:600;text-decoration:none}
+nav a:last-child{margin-right:0}
+nav a:hover{text-decoration:underline}
+nav a:first-child{padding:.35rem .8rem;border-radius:.5rem;background:#2c6a5c;color:#fff}
+@media (max-width:700px){nav a{margin-right:.6rem;font-size:.9rem}nav a:first-child{padding:.35rem .55rem}.shot img{margin-left:auto;margin-right:auto}}
+@media (max-width:360px){nav a{margin-right:.4rem;font-size:.84rem}nav a:first-child{padding:.35rem .45rem}}
+@media (min-width:701px){.brand{float:left;margin:.55rem 0 0;position:relative;z-index:5}nav{text-align:right}}
 a{color:#2c6a5c}
 code{font-size:.9em;overflow-wrap:anywhere}
 li{margin:.35rem 0}
@@ -30,6 +48,8 @@ figure.film{margin:1.4rem 0}
 .shot img{cursor:zoom-in}
 .shot img.zoomed{position:fixed;top:0;left:0;z-index:5;box-sizing:border-box;width:100%;height:100%;max-width:none;margin:0;padding:.5rem;object-fit:contain;background:rgba(15,21,20,.92);border:0;border-radius:0;box-shadow:none;cursor:zoom-out}
 .btn{display:inline-block;margin:.3rem .4rem .3rem 0;padding:.55rem 1rem;border-radius:.5rem;background:#2c6a5c;color:#fff;text-decoration:none;font-weight:600}
+.btn.big{padding:.8rem 1.4rem;font-size:1.08rem}
+.btn + a{display:inline-block}
 /* js/system.js on the download page: the buttons for another system than the visitor's are outlines. */
 .btn.other{background:transparent;color:#2c6a5c;box-shadow:inset 0 0 0 2px #2c6a5c}
 .note{padding:.7rem 1rem;border-left:4px solid #c9a227;background:#fbf6e6}
@@ -44,6 +64,42 @@ figure.film{margin:1.4rem 0}
 .points li{margin:.4rem 0;padding-left:1.5rem;position:relative}
 .points li::before{content:"✓";position:absolute;left:0;color:#2c6a5c;font-weight:700}
 .again{margin:1.6rem 0}
+/* The home page (the only one with .hero) is wide on a computer: the first screen is words beside the app's picture,
+   each feature a row of words beside its screen (every other one flipped), cards across; headings and running text
+   stay a centred column of the articles' width. A browser without :has() shows the narrow page, which works too. */
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:.45rem;margin:.6rem 0 1rem;padding:0}
+.chips li{margin:0;padding:.25rem .7rem;border:1px solid #d6dcd9;border-radius:2rem;background:#fff;font-size:.92rem;font-weight:600}
+.hero h1{margin-top:1.2rem}
+.feature{margin:2.2rem 0}
+.feature > :is(h2,h3){margin-top:0}
+body:has(.hero){max-width:72rem}
+body:has(.hero) > div > *{max-width:44rem;margin-left:auto;margin-right:auto}
+body:has(.hero) > div > :is(nav,.cards){max-width:none}
+body:has(.hero) > div > figure.film{max-width:54rem}
+body:has(.hero) > div > h2{font-size:1.5rem;margin-top:3rem}
+body:has(.hero) .feature > h2{font-size:1.5rem}
+body:has(.hero) .feature > h3{font-size:1.3rem}
+body:has(.hero) > div > h2:has(+ .cards){text-align:center}
+body:has(.hero) > div > .again{text-align:center}
+@media (min-width:900px){
+body:has(.hero) > div > :is(.hero,.feature){max-width:none}
+body:has(.hero) .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:3rem;align-items:center;margin:1.5rem 0 3rem}
+body:has(.hero) .hero h1{font-size:2.7rem;line-height:1.1;margin-top:0}
+body:has(.hero) .hero figure{margin:0}
+body:has(.hero) > div > h2,body:has(.hero) .feature > h2{font-size:1.8rem}
+body:has(.hero) > div > h2{margin-top:4rem}
+body:has(.hero) .feature > h3{font-size:1.45rem}
+body:has(.hero) .feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);grid-template-rows:1fr auto auto auto 1fr;column-gap:3.5rem;margin:4.5rem 0}
+body:has(.hero) .feature > *{grid-column:1}
+body:has(.hero) .feature > :is(h2,h3){grid-row:2}
+body:has(.hero) .feature > p{grid-row:3}
+body:has(.hero) .feature > figure ~ p{grid-row:4}
+body:has(.hero) .feature > figure{grid-column:2;grid-row:1 / -1;align-self:center;margin:0}
+body:has(.hero) .feature.flip{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+body:has(.hero) .feature.flip > *{grid-column:2}
+body:has(.hero) .feature.flip > figure{grid-column:1}
+body:has(.hero) .feature > figure.phone{justify-self:center}
+}
 footer{margin-top:3rem;padding-top:.8rem;border-top:1px solid #d6dcd9;font-size:.9rem;color:#55625f}
 dt{font-weight:600;margin-top:1rem}
 dd{margin:.2rem 0 0}
@@ -54,7 +110,7 @@ dd{margin:.2rem 0 0}
 /* "Send me the download link", for a phone's visitor only (the app installs on a computer): .signup's flex would show it everywhere. */
 form.onphone{display:none}
 @media (max-width:700px){form.onphone{display:flex}}
-@media (prefers-color-scheme:dark){body{background:#0f1514;color:#e3ebe7}.points li::before{color:#6db8a4}.card{background:#161f1d;border-color:#2a3735;border-top-color:#3f8a77}a{color:#6db8a4}nav,hr,footer{border-color:#2a3735}.small,footer{color:#97a9a4}.shot img{border-color:#2a3735}.film video{border-color:#2a3735}.film figcaption{color:#97a9a4}.btn{background:#3f8a77;color:#fff}.btn.other{background:transparent;color:#6db8a4;box-shadow:inset 0 0 0 2px #3f8a77}.note{background:#262212;border-color:#a8871d}.signup input[type=email]{background:#1a2321;border-color:#3a4a47}.signup button{background:#3f8a77}}
+@media (prefers-color-scheme:dark){body{background:#0f1514;color:#e3ebe7}nav{background:#0f1514}nav a:first-child{background:#33786a;color:#fff}.chips li{background:#161f1d;border-color:#2a3735}.points li::before{color:#6db8a4}.card{background:#161f1d;border-color:#2a3735;border-top-color:#3f8a77}a{color:#6db8a4}nav,hr,footer{border-color:#2a3735}.small,footer{color:#97a9a4}.shot img{border-color:#2a3735}.film video{border-color:#2a3735}.film figcaption{color:#97a9a4}.btn{background:#3f8a77;color:#fff}.btn.other{background:transparent;color:#6db8a4;box-shadow:inset 0 0 0 2px #3f8a77}.note{background:#262212;border-color:#a8871d}.signup input[type=email]{background:#1a2321;border-color:#3a4a47}.signup button{background:#3f8a77}}
 /* The articles (zmiany-2027/): the date they were checked, figures still awaiting a final act, tables that fit a phone,
    the update log and sources, and the calculator. */
 .meta{font-size:.9rem;color:#55625f;margin:-.4rem 0 1rem}
