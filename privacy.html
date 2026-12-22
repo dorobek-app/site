@@ -7,7 +7,9 @@
 <link rel="alternate" hreflang="en" href="https://dorobek.app/en/privacy.html">
 <meta property="og:site_name" content="Dorobek"><meta property="og:type" content="website"><meta property="og:title" content="Prywatność"><meta property="og:description" content="Co aplikacja Dorobek i ta strona wysyłają, dokąd, i co zostaje na Twoim komputerze."><meta property="og:url" content="https://dorobek.app/privacy.html"><meta property="og:locale" content="pl_PL"><meta property="og:image" content="https://dorobek.app/img/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css"></head><body id="top">
+<link rel="stylesheet" href="style.css">
+<script src="js/seen.js" defer></script>
+</head><body id="top">
 <div id="pl">
 <a class="brand" href="index.html#pl"><svg viewBox="14 13 72 72" width="22" height="22" aria-hidden="true"><g stroke-width="5" stroke-linejoin="round"><path d="M37.5 29.5h25l6 15.5h-37z" fill="#c39a3a" stroke="#c39a3a"/><path d="M27.5 53H46v15.5H19.5z" fill="#2c6a5c" stroke="#2c6a5c"/><path d="M54 53h18.5l8 15.5H54z" fill="#7fb0a2" stroke="#7fb0a2"/></g></svg>Dorobek</a>
 <nav><a href="download.html#pl">Pobierz</a> · <a href="index.html#cena">Cena</a> · <a href="help.html#pl">Pomoc</a> · <a href="poradniki/">Poradniki</a> · <a href="en/privacy.html" lang="en" hreflang="en">English</a></nav>
@@ -106,10 +108,24 @@ z ekranu są widoczne, a obraz zobaczysz przed wysłaniem. Trafia do nas jako za
 i przechowujemy go tak jak zgłoszenia.</p>
 
 <h2>Ta strona</h2>
-<p>Nie używa ciasteczek, nie ma narzędzi śledzących i nie wczytuje czcionek, skryptów ani obrazów z innych stron.
-Działa na GitHub Pages, które ze względów bezpieczeństwa zapisują adresy internetowe odwiedzających, jak opisuje
+<p>Nie używa ciasteczek, niczego nie zapisuje w Twojej przeglądarce i nie wczytuje czcionek, skryptów ani obrazów
+z innych stron. Działa na GitHub Pages, które ze względów bezpieczeństwa zapisują adresy internetowe odwiedzających, jak opisuje
 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">oświadczenie GitHuba
 o prywatności</a>.</p>
+<p id="odslony"><b>Liczymy odsłony stron</b>, żeby wiedzieć, które artykuły są czytane i które prowadzą do pobrania
+aplikacji. Robimy to bez pytania o zgodę; nie używamy do tego ciasteczek ani niczego, co zostaje w Twojej
+przeglądarce. Gdy otwierasz stronę albo naciskasz przycisk pobierania, skrypt tej strony wysyła na serwer licencji
+Dorobka (<code>licence.dorobek.app</code>, na serwerze Hetzner w Finlandii, w UE) trzy rzeczy: adres tej strony bez
+tego, co po znaku zapytania, skąd przychodzisz (samą nazwę innej witryny, np. <code>google.com</code>, albo poprzednią
+stronę dorobek.app) i co się stało (odsłona albo przycisk pobierania dla danego systemu). Jak przy każdym połączeniu,
+przeglądarka podaje przy tym to, co podaje zawsze, np. swoją nazwę i język; serwer niczego z tego nie zapisuje.
+Serwer liczy tylko strony, które ta witryna naprawdę ma (błędnie wpisany adres nie jest zapisywany), dolicza odsłonę do dziennej liczby dla tej strony, tego, skąd przychodzisz, i tego, co się stało, i nie zapisuje nic więcej: ani adresu internetowego, ani przeglądarki, ani godziny,
+ani żadnego identyfikatora. Nie ma więc po czym odróżnić jednej osoby od drugiej ani połączyć dwóch odsłon ze sobą czy
+z zainstalowaną aplikacją; w dniu, w którym stronę otwarto raz, liczba wynosi jednak 1. Adres internetowy, bez którego
+połączenie nie jest możliwe, serwer trzyma najwyżej kilka minut, tylko w pamięci, żeby ograniczać nadużycia, i nigdzie
+go nie zapisuje. Podstawą jest nasz prawnie uzasadniony interes (art. 6 ust. 1 lit. f RODO). Sprzeciw wyrażasz w
+przeglądarce: gdy ma włączone „Nie śledź” (Do Not Track) albo Global Privacy Control, skrypt nie wysyła niczego.
+Dzienne liczby przechowujemy do 25 miesięcy.</p>
 
 <h2 id="zakup">Zakup subskrypcji</h2>
 <p>Gdy ruszy sprzedaż, subskrypcję sprzedaje w swoim imieniu Stripe (Stripe Managed Payments): przyjmuje płatność,
