@@ -48,6 +48,8 @@ nieobowiązkowe), one też tam trafiają.</li>
   oraz adres, z którego przyszło żądanie na Twoim komputerze: tak bank rozpoznaje, że to Ty jesteś przy ekranie.</li>
 <li><b>Firma → KSeF</b>: aplikacja pobiera Twoje faktury z Krajowego Systemu e-Faktur Ministerstwa Finansów na Twój
   komputer. Do KSeF trafia tylko Twój NIP i token, którym się logujesz; aplikacja nie wysyła tam żadnych faktur.</li>
+<li><b>Firma → sprawdzenie pliku JPK</b>: gdy sprawdzasz plik JPK_V7, aplikacja pobiera oficjalny schemat z serwisu
+  Ministerstwa Finansów (<code>crd.gov.pl</code>). Nic z Twoich danych tam nie trafia; plik jest sprawdzany na Twoim komputerze.</li>
 <li><b>Pomoc AI</b>, z Twoim własnym kluczem API Anthropic: pytanie oraz dane, paragon, faktura (lub jej opis) lub wyciąg, o które pytasz,
   trafiają do Anthropic do odczytania, a odpowiedź wraca na Twój komputer. Nic nie jest wysyłane, dopóki nie zapytasz.</li>
 <li><b>Zapytaj Dorobka</b> (pomoc AI w ramach subskrypcji, wyłączona, dopóki jej nie włączysz): Twoje pytanie o aplikację
@@ -56,7 +58,7 @@ nieobowiązkowe), one też tam trafiają.</li>
   nie uczy na tym modeli i usuwa to w ciągu 30 dni, chyba że jego zabezpieczenia to oznaczą albo prawo wymaga dłużej; może to przetwarzać poza UE, na podstawie standardowych klauzul
   umownych UE. Nic nie jest wysyłane, dopóki nie zapytasz.</li>
 <li><b>Powiadomienia na telefonie</b>: treść przypomnienia idzie przez usługę powiadomień przeglądarki w telefonie
-  (Google, Apple lub Mozilla).</li>
+  (Google, Apple, Mozilla lub Microsoft).</li>
 <li><b>Poza domem</b>: <a href="relay.html#pl">przekaźnik</a> przekazuje szyfrowane połączenie, którego nie może
   odczytać, a aplikacja sprawdza w publicznym rejestrze certyfikatów (<code>crt.sh</code>) adres Twojego
   przekaźnika. Co przekaźnik widzi i przechowuje, mówi jego własna strona o prywatności. Jeśli zamiast przekaźnika

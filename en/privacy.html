@@ -48,6 +48,8 @@ optional), those go too.</li>
   your computer: that is how the bank can tell that you are at the screen.</li>
 <li><b>Business → KSeF</b>: the app fetches your invoices from the Ministry of Finance's e-invoicing system (KSeF) to
   your computer. KSeF receives only your NIP and the token you sign in with; the app sends no invoices there.</li>
+<li><b>Business → checking a JPK file</b>: when you check a JPK_V7 file, the app downloads the official schema from the
+  Ministry of Finance's site (<code>crd.gov.pl</code>). Nothing of yours is sent there; the file is checked on your computer.</li>
 <li><b>AI help</b>, with your own Anthropic API key: the question and the figures, receipt, invoice (or your description of one) or statement you ask about
   go to Anthropic to be read, and the answer comes back to your computer. Nothing is sent until you ask.</li>
 <li><b>Ask Dorobek</b> (AI help included in the subscription, off until you switch it on): your question about the app
@@ -56,7 +58,7 @@ optional), those go too.</li>
   allowance. Anthropic doesn't train models on it and deletes it within 30 days, unless its safety checks flag it or the law requires longer; it may process it outside the EU, under
   the EU's standard contractual clauses. Nothing is sent until you ask.</li>
 <li><b>Notifications on your phone</b>: the reminder text goes through your phone browser's push service (Google,
-  Apple or Mozilla) to your phone.</li>
+  Apple, Mozilla or Microsoft) to your phone.</li>
 <li><b>Away from home</b>: the <a href="relay.html#en">phone relay</a> passes an encrypted connection it can't read,
   and the app checks the public certificate log (<code>crt.sh</code>) for your relay address. The relay's own
   privacy page says what it sees and keeps. If you choose Tailscale instead of the relay, the connection goes
