@@ -7,13 +7,17 @@
 <link rel="alternate" hreflang="en" href="https://dorobek.app/en/help.html">
 <meta property="og:site_name" content="Dorobek"><meta property="og:type" content="website"><meta property="og:title" content="Help"><meta property="og:description" content="First steps with Dorobek and answers to common questions."><meta property="og:url" content="https://dorobek.app/en/help.html"><meta property="og:locale" content="en_GB"><meta property="og:image" content="https://dorobek.app/img/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="../favicon.png"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../style.css"></head><body id="top">
+<link rel="stylesheet" href="../style.css"><script src="../js/zoom.js" defer></script>
+</head><body id="top">
 <div id="en">
 <a class="brand" href="index.html#en"><svg viewBox="14 13 72 72" width="22" height="22" aria-hidden="true"><g stroke-width="5" stroke-linejoin="round"><path d="M37.5 29.5h25l6 15.5h-37z" fill="#c39a3a" stroke="#c39a3a"/><path d="M27.5 53H46v15.5H19.5z" fill="#2c6a5c" stroke="#2c6a5c"/><path d="M54 53h18.5l8 15.5H54z" fill="#7fb0a2" stroke="#7fb0a2"/></g></svg>Dorobek</a>
 <nav><a href="download.html#en">Download</a> · <a href="index.html#price">Price</a> · <a href="help.html#en">Help</a> · <a href="../help.html#pl" lang="pl" hreflang="pl">Polski</a></nav>
 
 <h1>Help</h1>
-<h2>First steps</h2>
+<p class="lead">The shortest way from installing to your first saved month, and under it the answers to the most common questions.</p>
+<ul class="chips"><li><a href="#start">First steps</a></li><li><a href="#data">Your figures and backups</a></li><li><a href="#subscription">Price and subscription</a></li><li><a href="#phone">On your phone</a></li><li><a href="#in-the-app">In the app</a></li><li><a href="#problems">When something doesn't work</a></li></ul>
+
+<h2 id="start">First steps</h2>
 <ol>
 <li><b>Install it</b> from the <a href="download.html#en">download page</a>. The first time, Windows warns you,
   because its installer isn't signed yet; the download page says what to choose.</li>
@@ -25,8 +29,9 @@
   pick a day for the monthly reminder.</li>
 <li><b>Choose a backup folder</b> in Settings → Backups, ideally one that syncs to the cloud.</li>
 </ol>
+<figure class="shot"><picture><source media="(max-width:700px)" srcset="../img/update-m.png" width="400" height="600"><img src="../img/update.png" alt="Update: this month's balances, each next to last month's" width="740" height="600" loading="lazy"></picture></figure>
 
-<h2>Questions</h2>
+<h2 id="data">Your figures and backups</h2>
 <dl>
 <dt>Where are my figures kept?</dt>
 <dd>On your computer only. Windows: <code>Documents\NetWorth Tracker</code>. Mac:
@@ -35,6 +40,14 @@
   Mac: <code>~/Library/Caches/NetWorth Tracker</code>), so a data folder in the cloud doesn't upload them with each change.</dd>
 <dt>Do I need an account?</dt>
 <dd>No. Nothing to sign up for, and no sign-in.</dd>
+<dt>I forgot my password.</dt>
+<dd>If you encrypted your data with a password, it can't be recovered without it.</dd>
+<dt>I lost everything.</dt>
+<dd>In Settings → Backups, choose Restore next to an earlier copy.</dd>
+</dl>
+
+<h2 id="subscription">Price and subscription</h2>
+<dl>
 <dt>What does it cost?</dt>
 <dd>The first 90 days are free, with every feature and no card. Then a yearly subscription is <a href="index.html#price">149 zł a
   year</a>, and the phone relay comes with it.</dd>
@@ -42,30 +55,39 @@
 <dd>Three with one subscription, and any number of phones. Settings → Subscription lists them and frees one you no longer use.</dd>
 <dt>What happens if I don't renew?</dt>
 <dd>The app becomes read-only. You can still see and export everything; you can add new months again once you renew.</dd>
+</dl>
+
+<h2 id="phone">On your phone</h2>
+<dl>
 <dt>Can I use it on my phone?</dt>
 <dd>At home, yes: Settings → Use it on your phone, turn it on, choose “Show the code” and scan it with the phone on the
   same Wi‑Fi. The computer has to be on with the app running. Away from home: Tailscale or the relay, which comes with the subscription.</dd>
+<dt>My phone can't find the computer.</dt>
+<dd>The computer's address has changed. Show a new code in Settings and scan it again.</dd>
+</dl>
+<figure class="shot phone"><img src="../img/phone.png" alt="Dorobek on a phone: net worth and where the change came from" width="390" height="780" loading="lazy"></figure>
+
+<h2 id="in-the-app">In the app</h2>
+<dl>
 <dt>How do I ask how to do something?</dt>
 <dd>Press the <b>?</b> at the top (Ask Dorobek) and type your question, say "how do I add a bank statement?". AI answers
   from the app's guide, with buttons for the right screens; an answer can be wrong, so check it. AI help is included in
   the subscription, with a monthly allowance, and off until you switch it on; without it, the same box searches the app.</dd>
-<dt>I saved a wrong figure.</dt>
-<dd>Press Undo, or open the month in Update and correct it, or click the item on Home and fix that month there.</dd>
-<dt>The page won't open.</dt>
-<dd>Check the icon is near the clock. If it isn't, start the app again.</dd>
-<dt>My phone can't find the computer.</dt>
-<dd>The computer's address has changed. Show a new code in Settings and scan it again.</dd>
-<dt>A share has no price.</dt>
-<dd>The price source didn't answer. Try again later, or enter it as an “Investment account” with a total.</dd>
-<dt>I forgot my password.</dt>
-<dd>If you encrypted your data with a password, it can't be recovered without it.</dd>
-<dt>I lost everything.</dt>
-<dd>In Settings → Backups, choose Restore next to an earlier copy.</dd>
 <dt>Does it tell me what to invest in?</dt>
 <dd>No. It shows your figures and calculations from them (projections, returns, tax), which are calculations, not
   advice.</dd>
 </dl>
-<p>The full guide is in the app, under Help. Still stuck? Write to <a href="mailto:kontakt@dorobek.app">kontakt@dorobek.app</a>.</p>
+
+<h2 id="problems">When something doesn't work</h2>
+<dl>
+<dt>I saved a wrong figure.</dt>
+<dd>Press Undo, or open the month in Update and correct it, or click the item on Home and fix that month there.</dd>
+<dt>The page won't open.</dt>
+<dd>Check the icon is near the clock. If it isn't, start the app again.</dd>
+<dt>A share has no price.</dt>
+<dd>The price source didn't answer. Try again later, or enter it as an “Investment account” with a total.</dd>
+</dl>
+<p>The full guide is in the app, under Help. What each version changed: <a href="whats-new.html#en">What's new</a>. Still stuck? Write to <a href="mailto:kontakt@dorobek.app">kontakt@dorobek.app</a>.</p>
 
 <footer>Dorobek is made by Mateusz Łukowiec Consulting, ul. Objazdowa 41, 43-100 Tychy, Poland. NIP: 6462863603.
 Contact: <a href="mailto:kontakt@dorobek.app">kontakt@dorobek.app</a>. This site sets no cookies and loads nothing from other sites. <a href="relay.html#en">Phone relay</a> · <a href="privacy.html#en">Privacy</a>.</footer>
