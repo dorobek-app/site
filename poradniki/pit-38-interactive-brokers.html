@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PIT-38 za 2026 z Interactive Brokers: bez PIT-8C — Dorobek</title>
+<meta name="description" content="PIT-38 za 2026 r. z Interactive Brokers: których raportów użyć zamiast PIT-8C, jak policzyć FIFO i kurs NBP, dywidendy z W-8BEN i podatek od odsetek w Irlandii.">
+<link rel="canonical" href="https://dorobek.app/poradniki/pit-38-interactive-brokers.html">
+<meta property="og:site_name" content="Dorobek"><meta property="og:type" content="article"><meta property="og:title" content="PIT-38 za 2026 z Interactive Brokers: bez PIT-8C"><meta property="og:description" content="PIT-38 za 2026 r. z Interactive Brokers: których raportów użyć zamiast PIT-8C, jak policzyć FIFO i kurs NBP, dywidendy z W-8BEN i podatek od odsetek w Irlandii."><meta property="og:url" content="https://dorobek.app/poradniki/pit-38-interactive-brokers.html"><meta property="og:locale" content="pl_PL"><meta property="og:image" content="https://dorobek.app/img/share-pit-38-interactive-brokers.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../favicon.png"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"PIT-38 za 2026 rok z Interactive Brokers: jak rozliczyć konto bez PIT-8C","inLanguage":"pl","datePublished":"2026-12-23","dateModified":"2026-12-23","author":{"@type":"Organization","name":"Dorobek"},"publisher":{"@type":"Organization","name":"Dorobek"},"mainEntityOfPage":"https://dorobek.app/poradniki/pit-38-interactive-brokers.html","image":"https://dorobek.app/img/share-pit-38-interactive-brokers.png"}</script>
+<script src="../js/zoom.js" defer></script>
+<script src="../js/seen.js" defer></script>
+</head><body id="top">
+<a class="brand" href="../index.html#pl"><svg viewBox="14 13 72 72" width="22" height="22" aria-hidden="true"><g stroke-width="5" stroke-linejoin="round"><path d="M37.5 29.5h25l6 15.5h-37z" fill="#c39a3a" stroke="#c39a3a"/><path d="M27.5 53H46v15.5H19.5z" fill="#2c6a5c" stroke="#2c6a5c"/><path d="M54 53h18.5l8 15.5H54z" fill="#7fb0a2" stroke="#7fb0a2"/></g></svg>Dorobek</a>
+<nav><a href="../download.html#pl">Pobierz</a> · <a href="../index.html#cena">Cena</a> · <a href="../help.html#pl">Pomoc</a> · <a href="../poradniki/">Poradniki</a></nav>
+<article>
+<h1>PIT-38 za 2026 rok z Interactive Brokers: jak rozliczyć konto bez PIT-8C</h1>
+<p class="meta">Stan na <time datetime="2026-12-23">23 grudnia 2026 r.</time> To, co Interactive Brokers udostępnia i pobiera, pochodzi z jego stron pomocy i przewodników (odczyt z tego dnia) i może się zmienić. <a href="#aktualizacje">Aktualizacje</a> · <a href="#zrodla">Źródła</a></p>
+<figure class="ill"><img src="../img/ill-pit-38.svg" alt="Ilustracja: rosnący wykres, formularz i kalkulator" width="740" height="370"></figure>
+
+<p class="lead">Wśród dokumentów, które Interactive Brokers (IBKR) udostępnia klientom spoza USA, nie ma polskiego PIT-8C. Dochód ze sprzedaży akcji i ETF oraz
+podatek od dywidend liczysz samodzielnie z raportów brokera: w kolejności FIFO i po kursach NBP. PIT-38 składasz
+i podatek płacisz do <b>30 kwietnia 2027 r.</b></p>
+
+<h2>Co dostajesz od IBKR</h2>
+<p>Rachunki mieszkańców Unii Europejskiej prowadzi irlandzka spółka Interactive Brokers Ireland Limited. Klientom
+spoza USA udostępnia roczne zestawienia, ale zastrzega, że nie pomaga w zeznaniach podatkowych. Raporty są w Client
+Portal, w menu Performance &amp; Reports.</p>
+<table>
+<tr><th>Raport</th><th>Co zawiera, gdzie i kiedy</th></tr>
+<tr><td>Activity Statement</td><td>Transakcje z prowizjami, dywidendy, podatek u źródła, odsetki.<br>Statements; roczny albo własny okres do 365 dni; PDF, CSV albo HTML. Roczny na przełomie stycznia i lutego (za 2025 r.: 2 lutego 2026 r.).</td></tr>
+<tr><td>Dividend Report</td><td>Dywidendy i płatności zastępcze z pobranym podatkiem, w walucie bazowej rachunku.<br>Tax Documents; za 2025 r. dla klientów spoza USA był 17 marca 2026 r.</td></tr>
+<tr><td>Form 1042-S</td><td>Dochody ze źródeł w USA i pobrany tam podatek, w dolarach.<br>Tax Documents; za 2025 r. był 16 marca 2026 r.</td></tr>
+<tr><td>Trade Confirmation Report</td><td>Każda transakcja z datą zawarcia i datą rozliczenia.<br>Statements.</td></tr>
+</table>
+<p>Terminów dla dokumentów za 2026 r. IBKR jeszcze nie podał.</p>
+
+<h2>Dlaczego nie przepisujesz wyniku z wyciągu</h2>
+<p>Activity Statement podaje „Realized P/L”, ale to nie jest kwota do PIT-38:</p>
+<ul>
+<li>IBKR łączy sprzedaż z zakupami domyślnie w kolejności FIFO, ale metodę można na rachunku zmienić;</li>
+<li>przelicza wszystko na walutę bazową rachunku po własnych kursach, a nie po kursach NBP.</li>
+</ul>
+<p>Z wyciągu bierzesz więc same transakcje, a przychód, koszty i kursy liczysz według polskiej ustawy.</p>
+
+<p class="inapp"><b>W Dorobku</b> wczytujesz Activity Statement w CSV, a aplikacja sama bierze kursy NBP sprzed dnia rozliczenia, liczy FIFO i podaje kwoty do PIT-38. <a href="../download.html#pl">Wypróbuj przez 90 dni za darmo</a>.</p>
+
+<h2>Sprzedaż akcji i ETF krok po kroku</h2>
+<ol>
+<li><b>Pobierz transakcje od pierwszego zakupu.</b> W Client Portal: Performance &amp; Reports → Statements →
+  Activity, własny okres, format CSV. Jeden wyciąg obejmuje najwyżej 365 dni, a koszt sprzedanych papierów
+  pochodzi z lat, w których zostały kupione: potrzebujesz też wyciągów z wcześniejszych lat. Roczne są dostępne za
+  pięć poprzednich lat, a z własnym okresem za cztery, więc warto zapisywać je co roku.</li>
+<li><b>Ustal kolejność FIFO.</b> Gdy nie da się wskazać, które papiery sprzedajesz, przyjmuje się, że najpierw te
+  kupione najwcześniej, osobno dla każdego rachunku.</li>
+<li><b>Dolicz prowizje.</b> W sekcji Trades są w kolumnie „Comm/Fee”. Prowizja od zakupu jest kosztem razem z ceną,
+  prowizja od sprzedaży też.</li>
+<li><b>Przelicz po kursie NBP.</b> Przychód po średnim kursie z ostatniego dnia roboczego przed dniem rozliczenia
+  sprzedaży, koszt po kursie z ostatniego dnia roboczego przed dniem rozliczenia zakupu. Wyciąg pokazuje datę
+  zawarcia transakcji: rozliczenie akcji z USA następuje dzień roboczy później (przy transakcjach sprzed 28 maja
+  2024 r.: dwa dni robocze), a z giełd w UE dwa dni robocze później. Dla akcji z USA właściwy jest więc zwykle kurs
+  z dnia zawarcia transakcji. Dokładną
+  datę („Settle Date”) ma Trade Confirmation Report.</li>
+<li><b>Policz dochód.</b> Przychód minus koszty; od dochodu płacisz 19%. Sprzedaż z ostatnich dni grudnia
+  rozliczona w styczniu należy do zeznania za następny rok.</li>
+</ol>
+
+<h2>Dywidendy i formularz W-8BEN</h2>
+<p>Od dywidend spółek z USA IBKR pobiera 30%, a z ważnym formularzem W-8BEN stawkę z umowy: dla mieszkańca Polski
+15%. Formularz jest ważny do końca trzeciego roku kalendarzowego po roku podpisania; odnawiasz go w Client Portal
+(Settings → Account Profile → Tax Forms), a IBKR przypomina o tym e-mailem. Gdy wygaśnie, wraca stawka 30%.</p>
+<p>Dywidendy są w sekcji Dividends, a pobrany podatek w sekcji Withholding Tax. W Polsce podatek wynosi 19% od
+dywidendy brutto i odliczasz od niego podatek zapłacony za granicą, najwyżej do kwoty 19% od tej dywidendy: przy
+15% z USA dopłacasz 4%. Gdy za granicą pobrano więcej niż stawkę z umowy o unikaniu podwójnego opodatkowania, Dyrektor KIS uznawał, że odliczyć można tylko stawkę z umowy; sądy administracyjne orzekły, że limitem jest 19% z ustawy (NSA, II FSK 1171/22). Dywidendę przeliczasz po kursie NBP z ostatniego dnia roboczego przed dniem jej
+otrzymania, a podatek zagraniczny po kursie sprzed dnia jego pobrania.</p>
+<p>Sekcja „Payment In Lieu Of Dividends” to płatności zastępcze za dywidendę, a nie dywidenda od spółki. Jak je
+zakwalifikować w zeznaniu, sprawdź w objaśnieniach albo z doradcą: ten poradnik tego nie rozstrzyga.</p>
+
+<h2>Odsetki od gotówki: podatek w Irlandii</h2>
+<p>Od odsetek wypłacanych od wolnych środków irlandzki IBKR pobiera irlandzki podatek u źródła w wysokości 20%,
+chyba że klient przekaże IBKR irlandzki formularz 8-3-6 o zastosowanie stawki z umowy podatkowej, potwierdzony przez urząd skarbowy w kraju zamieszkania (albo z certyfikatem rezydencji). Pobraną kwotę
+widać w sekcji Withholding Tax miesięcznego wyciągu, w walucie odsetek.</p>
+<p>W Polsce odsetki uzyskane za granicą też podlegają 19% i wykazujesz je w zeznaniu rocznym, odliczając podatek
+zapłacony za granicą, najwyżej do kwoty 19% od tych odsetek. Irlandzkie 20% to więcej niż 19%, a spór o limit odliczenia (wyżej, przy dywidendach) dotyczy także odsetek: nadwyżki ponad limit nie odliczysz.</p>
+
+<h2>Czego ten poradnik nie obejmuje</h2>
+<ul>
+<li><b>Wymiany walut na rachunku.</b> IBKR pokazuje je jako transakcje Forex i w osobnych zestawieniach;</li>
+<li><b>Pożyczania akcji</b> (Stock Yield Enhancement Program), którego dochód jest w sekcji Interest;</li>
+<li>opcji, kontraktów i innych instrumentów pochodnych.</li>
+</ul>
+<p>Jeśli Cię dotyczą, sprawdź je w objaśnieniach do formularza albo z doradcą podatkowym.</p>
+
+<h2>Najczęstsze błędy</h2>
+<ul>
+<li>przepisany „Realized P/L” z wyciągu zamiast własnego wyliczenia;</li>
+<li>kurs liczony od dnia zawarcia transakcji zamiast od dnia jej rozliczenia;</li>
+<li>brak wyciągów z lat zakupu, a więc brak kosztu;</li>
+<li>wygasły W-8BEN i 30% podatku w USA zamiast 15%;</li>
+<li>pominięte odsetki od gotówki i pobrany od nich irlandzki podatek.</li>
+</ul>
+
+<figure class="shot"><img src="../img/art-sezon.png" alt="Sezon podatkowy w Dorobku: lista spraw do zeznań za rok z kwotami do PIT-38 i terminem" width="740" height="600" loading="lazy"></figure>
+
+<div class="cta"><p><b>Dorobek liczy to za Ciebie.</b> Wczytujesz Activity Statement z Interactive Brokers, a aplikacja sama przelicza
+transakcje po kursie NBP z dnia przed ich rozliczeniem, liczy FIFO i podaje kwoty do PIT-38 w kolejności formularza. Dane zostają na Twoim komputerze.</p>
+<p><a class="btn" href="../download.html#pl">Pobierz Dorobek: 90 dni za darmo</a></p></div>
+
+<p class="small">To informacja o przepisach i obliczenia, nie porada podatkowa. Przed złożeniem zeznania sprawdź
+kwoty z objaśnieniami do formularza na podatki.gov.pl albo z doradcą podatkowym.</p>
+
+<div class="news" id="wiadomosci">
+<p><b>Nowe liczby i terminy e-mailem.</b> Zostaw adres, a damy znać, gdy pojawi się coś nowego, także nowy artykuł
+o zmianach: najwyżej jeden e-mail w miesiącu, nic więcej.</p>
+<form class="signup" method="post" action="https://licence.dorobek.app/v1/news">
+<input type="hidden" name="lang" value="pl">
+<label for="news-email-pl">Adres e-mail</label>
+<input id="news-email-pl" type="email" name="email" required maxlength="254" autocomplete="email">
+<button type="submit">Chcę dostawać wiadomości</button>
+</form>
+<p class="small">Najpierw wyślemy jeden e-mail z prośbą o potwierdzenie adresu; dopóki go nie potwierdzisz, nic więcej
+nie wyślemy, a niepotwierdzony adres usuwamy po 7 dniach. W każdym e-mailu jest link do rezygnacji. Adres jest
+przechowywany na serwerze licencji Dorobka (<code>licence.dorobek.app</code>), a e-maile wysyła Scaleway
+(<a href="../privacy.html#wiadomosci">prywatność</a>).</p>
+</div>
+
+<p class="more"><b>Zobacz też:</b> <a href="pit-38-xtb-ibkr-revolut.html">PIT-38 za 2026 rok: zasady dla każdego brokera</a> · <a href="pit-38-xtb.html">PIT-38 z XTB</a> · <a href="pit-38-revolut.html">PIT-38 z Revolut</a> · <a href="../zmiany-2027/terminy-rozliczenia-2026.html">Terminy rozliczenia za 2026 r.</a> · <a href="../zmiany-2027/">wszystkie zmiany 2027</a></p>
+
+<section id="aktualizacje" class="log">
+<h2>Aktualizacje</h2>
+<ul>
+<li><time datetime="2026-12-23">23 grudnia 2026 r.</time> Pierwsza wersja.</li>
+</ul>
+</section>
+
+<section id="zrodla" class="sources">
+<h2>Źródła</h2>
+<ol>
+<li><a href="https://eli.gov.pl/eli/DU/2026/592/ogl">Ustawa o podatku dochodowym od osób fizycznych, tekst jednolity
+  (Dz.U. 2026 poz. 592)</a>: art. 45 ust. 1 i 1a (termin), art. 11a (kurs NBP), art. 17 ust. 1ab pkt 1 (dzień powstania przychodu), art. 24 ust. 10 (FIFO), art. 30b ust. 1 (19%), art. 30a ust. 1, 9 i 11 (dywidendy i odsetki z zagranicy, podatek zapłacony za granicą).</li>
+<li><a href="https://eli.gov.pl/eli/DU/1976/178/ogl">Umowa między Polską a USA o unikaniu podwójnego opodatkowania
+  (Dz.U. 1976 nr 31 poz. 178)</a>: art. 11 ust. 2 (najwyżej 15% od dywidend osoby fizycznej).</li>
+<li><a href="https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/archiwum-tabela-a-csv-xls/">NBP: archiwum średnich
+  kursów walut (tabela A)</a>.</li>
+<li><a href="https://www.podatki.gov.pl/pit/">Ministerstwo Finansów: serwis o PIT</a>, formularze i objaśnienia.</li>
+</ol>
+</section>
+</article>
+
+<footer>Aplikację Dorobek tworzy Mateusz Łukowiec Consulting, ul. Objazdowa 41, 43-100 Tychy. NIP: 6462863603.
+Kontakt: <a href="mailto:kontakt@dorobek.app">kontakt@dorobek.app</a>. Ta strona nie używa ciasteczek i nie wczytuje
+niczego z innych stron. <a href="../relay.html#pl">Przekaźnik (telefon poza domem)</a> · <a href="../privacy.html#pl">Prywatność</a>.</footer>
+</body></html>
