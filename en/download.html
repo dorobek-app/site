@@ -8,6 +8,7 @@
 <meta property="og:site_name" content="Dorobek"><meta property="og:type" content="website"><meta property="og:title" content="Download"><meta property="og:description" content="Download Dorobek for Windows or Mac: 90 days free, with every feature, no card and no sign-up."><meta property="og:url" content="https://dorobek.app/en/download.html"><meta property="og:locale" content="en_GB"><meta property="og:image" content="https://dorobek.app/img/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="../favicon.png"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <script src="../js/od.js" defer></script>
+<script src="../js/z.js" defer></script>
 <script src="../js/system.js" defer></script>
 <link rel="stylesheet" href="../style.css">
 <script src="../js/seen.js" defer></script>
@@ -72,8 +73,8 @@ app sends where</a>). What each version brought:
 <a href="https://github.com/dorobek-app/releases/releases">releases page</a>.</p>
 
 <p class="small" id="beta">Beta: 100 testers get their first year free, with a beta code. Want to test it?
-<a href="mailto:kontakt@dorobek.app?subject=Beta%20code">Write to kontakt@dorobek.app</a> and we'll send a code, while codes last.
-We use your address only to answer and send the code.</p>
+<a href="#news">Leave your address in the news form</a> and tick “I want to test the beta”: codes are sent by hand,
+in batches, while codes last. Or write to <a href="mailto:kontakt@dorobek.app">kontakt@dorobek.app</a>.</p>
 
 <h2 id="news">News about Dorobek</h2>
 <p>Leave an address to hear when something new comes out: one email a month at most, nothing else. The news is
@@ -84,9 +85,17 @@ Every email has a link to stop.</p>
 <input type="hidden" name="lang" value="en">
 <label for="news-email">Email address</label>
 <input id="news-email" type="email" name="email" required maxlength="254" autocomplete="email">
+<input type="hidden" name="z" value="">
+<fieldset class="betaask">
+<input id="beta-ask" type="checkbox" name="beta" value="1"><label for="beta-ask">I want to test the beta: send me a code</label>
+<span class="which" role="group" aria-label="On which computer?"><b>On which computer?</b>
+<label><input type="radio" name="system" value="windows"> Windows</label>
+<label><input type="radio" name="system" value="mac"> Mac</label></span>
+</fieldset>
 <button type="submit">Send me news</button>
 </form>
-<p class="small">The address is kept on Dorobek's licence server (<code>licence.dorobek.app</code>), and
+<p class="small">With “I want to test the beta” ticked we also keep the system you chose and the short word from the link that
+led here, if it had one; you confirm the request with a link we email, and the code comes in an email of its own, sent by hand. The address is kept on Dorobek's licence server (<code>licence.dorobek.app</code>), and
 the emails go out through Scaleway (<a href="privacy.html#news">privacy</a>). The app itself never needs it.</p>
 
 <footer>Dorobek is made by Mateusz Łukowiec Consulting, ul. Objazdowa 41, 43-100 Tychy, Poland. NIP: 6462863603.

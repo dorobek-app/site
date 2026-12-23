@@ -9,6 +9,7 @@
 <link rel="icon" type="image/png" href="../favicon.png"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../style.css">
 <script src="../js/zoom.js" defer></script>
+<script src="../js/z.js" defer></script>
 <script src="../js/seen.js" defer></script>
 </head><body id="top">
 <a class="brand" href="../index.html#pl"><svg viewBox="14 13 72 72" width="22" height="22" aria-hidden="true"><g stroke-width="5" stroke-linejoin="round"><path d="M37.5 29.5h25l6 15.5h-37z" fill="#c39a3a" stroke="#c39a3a"/><path d="M27.5 53H46v15.5H19.5z" fill="#2c6a5c" stroke="#2c6a5c"/><path d="M54 53h18.5l8 15.5H54z" fill="#7fb0a2" stroke="#7fb0a2"/></g></svg>Dorobek</a>
@@ -97,8 +98,8 @@ wersji droższej i tańszej.</p>
 rocznie; gdy subskrypcja się skończy, dane dalej możesz oglądać i eksportować.</p>
 <p><a class="btn" href="../download.html#pl">Pobierz Dorobek: 90 dni za darmo</a></p></div>
 <p class="small" id="beta">Beta: 100 testerów dostaje pierwszy rok za darmo, z kodem beta. Chcesz testować?
-<a href="mailto:kontakt@dorobek.app?subject=Kod%20beta">Napisz na kontakt@dorobek.app</a>, a odeślemy kod, dopóki są kody.
-Twojego adresu użyjemy tylko po to, żeby odpowiedzieć i wysłać kod.</p>
+<a href="#wiadomosci">Zostaw adres w formularzu wiadomości</a> i zaznacz „Chcę testować betę”: kody wysyłamy ręcznie,
+partiami, dopóki są kody. Można też napisać na <a href="mailto:kontakt@dorobek.app">kontakt@dorobek.app</a>.</p>
 
 <div class="news" id="wiadomosci">
 <p><b>Nowe liczby i terminy e-mailem.</b> Zostaw adres, a damy znać, gdy pojawi się coś nowego, także nowy artykuł
@@ -107,10 +108,19 @@ o zmianach: najwyżej jeden e-mail w miesiącu, nic więcej.</p>
 <input type="hidden" name="lang" value="pl">
 <label for="news-email-pl">Adres e-mail</label>
 <input id="news-email-pl" type="email" name="email" required maxlength="254" autocomplete="email">
+<input type="hidden" name="z" value="">
+<fieldset class="betaask">
+<input id="beta-ask" type="checkbox" name="beta" value="1"><label for="beta-ask">Chcę testować betę: proszę o kod</label>
+<span class="which" role="group" aria-label="Na którym komputerze?"><b>Na którym komputerze?</b>
+<label><input type="radio" name="system" value="windows"> Windows</label>
+<label><input type="radio" name="system" value="mac"> Mac</label></span>
+</fieldset>
 <button type="submit">Chcę dostawać wiadomości</button>
 </form>
 <p class="small">Najpierw wyślemy jeden e-mail z prośbą o potwierdzenie adresu; dopóki go nie potwierdzisz, nic więcej
-nie wyślemy, a niepotwierdzony adres usuwamy po 7 dniach. W każdym e-mailu jest link do rezygnacji. Adres jest
+nie wyślemy, a niepotwierdzony adres usuwamy po 7 dniach. W każdym e-mailu jest link do rezygnacji.
+Z zaznaczonym „Chcę testować betę” zapisujemy też wybrany system i krótkie oznaczenie z linku prowadzącego
+na tę stronę, jeśli je miał; prośbę potwierdzasz linkiem z e-maila, a kod przychodzi osobnym e-mailem, wysyłanym ręcznie. Adres jest
 przechowywany na serwerze licencji Dorobka (<code>licence.dorobek.app</code>), a e-maile wysyła Scaleway
 (<a href="../privacy.html#wiadomosci">prywatność</a>).</p>
 </div>

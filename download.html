@@ -8,6 +8,7 @@
 <meta property="og:site_name" content="Dorobek"><meta property="og:type" content="website"><meta property="og:title" content="Pobierz"><meta property="og:description" content="Pobierz Dorobek na Windows lub Maca: 90 dni za darmo, ze wszystkimi funkcjami, bez karty i bez rejestracji."><meta property="og:url" content="https://dorobek.app/download.html"><meta property="og:locale" content="pl_PL"><meta property="og:image" content="https://dorobek.app/img/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <script src="js/od.js" defer></script>
+<script src="js/z.js" defer></script>
 <script src="js/system.js" defer></script>
 <link rel="stylesheet" href="style.css">
 <script src="js/seen.js" defer></script>
@@ -73,8 +74,8 @@ aplikacja wysyła i dokąd</a>). Co przyniosła każda wersja:
 <a href="https://github.com/dorobek-app/releases/releases">stronie wydań</a>.</p>
 
 <p class="small" id="beta">Beta: 100 testerów dostaje pierwszy rok za darmo, z kodem beta. Chcesz testować?
-<a href="mailto:kontakt@dorobek.app?subject=Kod%20beta">Napisz na kontakt@dorobek.app</a>, a odeślemy kod, dopóki są kody.
-Twojego adresu użyjemy tylko po to, żeby odpowiedzieć i wysłać kod.</p>
+<a href="#wiadomosci">Zostaw adres w formularzu wiadomości</a> i zaznacz „Chcę testować betę”: kody wysyłamy ręcznie,
+partiami, dopóki są kody. Można też napisać na <a href="mailto:kontakt@dorobek.app">kontakt@dorobek.app</a>.</p>
 
 <h2 id="wiadomosci">Wiadomości o Dorobku</h2>
 <p>Zostaw adres, a damy znać, gdy pojawi się coś nowego: najwyżej jeden e-mail w miesiącu, nic więcej. Najpierw wyślemy jeden
@@ -84,9 +85,17 @@ usuwamy po 7 dniach. W każdym e-mailu jest link do rezygnacji.</p>
 <input type="hidden" name="lang" value="pl">
 <label for="news-email-pl">Adres e-mail</label>
 <input id="news-email-pl" type="email" name="email" required maxlength="254" autocomplete="email">
+<input type="hidden" name="z" value="">
+<fieldset class="betaask">
+<input id="beta-ask" type="checkbox" name="beta" value="1"><label for="beta-ask">Chcę testować betę: proszę o kod</label>
+<span class="which" role="group" aria-label="Na którym komputerze?"><b>Na którym komputerze?</b>
+<label><input type="radio" name="system" value="windows"> Windows</label>
+<label><input type="radio" name="system" value="mac"> Mac</label></span>
+</fieldset>
 <button type="submit">Chcę dostawać wiadomości</button>
 </form>
-<p class="small">Adres jest przechowywany na serwerze licencji Dorobka (<code>licence.dorobek.app</code>),
+<p class="small">Z zaznaczonym „Chcę testować betę” zapisujemy też wybrany system i krótkie oznaczenie z linku prowadzącego
+na tę stronę, jeśli je miał; prośbę potwierdzasz linkiem z e-maila, a kod przychodzi osobnym e-mailem, wysyłanym ręcznie. Adres jest przechowywany na serwerze licencji Dorobka (<code>licence.dorobek.app</code>),
 a e-maile wysyła Scaleway (<a href="privacy.html#wiadomosci">prywatność</a>). Sama aplikacja nigdy go nie potrzebuje.</p>
 
 <footer>Aplikację Dorobek tworzy Mateusz Łukowiec Consulting, ul. Objazdowa 41, 43-100 Tychy. NIP: 6462863603.
